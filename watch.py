@@ -303,7 +303,7 @@ def fast_joins():
             except Exception:  # read again in the next round
                 continue
             t = codes.get("join")
-            seen = max(p.get("lastLogout") or 0, p.get("hbLeave") or 0, p.get("hbLast") or 0, codes.get("leave") or 0)
+            seen = max(p.get("lastLogout") or 0, p.get("hbLeave") or 0, hb_floor(p), codes.get("leave") or 0)
             if p["online"]:
                 # still shown online (e.g. joined without the mod, then rejoined with it before the
                 # bot saw the leave): a join code clearly after this login is a new session - but
@@ -318,11 +318,24 @@ def fast_joins():
     return found
 
 
+def hb_floor(st):
+    """The newest join code already used up. A new login's code must be newer than this, so a code
+    the owner's mod made earlier (e.g. a server switch) cannot verify a later, different login."""
+    return max(st.get("hbSeen") or 0, st.get("hbLast") or 0)
+
+
+def is_checked(st):
+    """Was the current session's login verified by a join code (for the card / sessions.csv)?"""
+    t, login = st.get("hbLast"), st.get("lastLogin")
+    return bool(t and login and abs(t - login) <= 180000)
+
+
 def join_ok(st, t):
-    """Is t (a join code's time) the code of the login the bot waits for?"""
+    """Is t (a join code's time) the code of the login the bot waits for? It must be newer than
+    every code already used up, so an attacker cannot ride on the owner's earlier code."""
     wait = st.get("hbWait") or {}
     ref = wait.get("login") or wait.get("since")
-    return bool(t and ref and t > (st.get("hbLast") or 0) and abs(t - ref) <= 180000)
+    return bool(t and ref and t > hb_floor(st) and abs(t - ref) <= 180000)
 
 
 def fast_codes():
@@ -348,11 +361,26 @@ def code_check(name, old, st, now_ms):
     returns the alarm card or None."""
     if not has_mod(name):
         return None
-    for k in ("hbWait", "hbLast", "hbFail", "hbGone"):
+    for k in ("hbWait", "hbLast", "hbFail", "hbGone", "hbSeen"):
         if old.get(k):
             st[k] = old[k]
     login = st.get("lastLogin")
-    if st["online"] and (not old.get("online") or (login and old.get("lastLogin") and login != old["lastLogin"])):
+    new_login = st["online"] and (not old.get("online")
+                                  or (login and old.get("lastLogin") and login != old["lastLogin"]))
+    # Use up the owner's join codes so none is left for an attacker to ride on after the owner
+    # leaves: the mod sends a join code on every Hypixel server switch; raise the replay floor
+    # (hbSeen) to the newest code while the checked session goes on, and when the session ends.
+    # hbLast, the code that verified THIS login, is left for the card / sessions.csv.
+    continuing = st["online"] and old.get("online") and login == old.get("lastLogin") and is_checked(old)
+    ended = old.get("online") and not st["online"]
+    if (continuing or ended) and not new_login:
+        try:
+            latest = heartbeat.read_code(name, st["uuid"])
+        except Exception:
+            latest = None
+        if latest and latest > hb_floor(st):
+            st["hbSeen"] = latest
+    if new_login:
         st["hbWait"] = {"since": now_ms, "login": login}
     wait = st.get("hbWait")
     if not wait:
@@ -376,6 +404,7 @@ def code_check(name, old, st, now_ms):
             return None
     if join_ok(st, t):
         st["hbLast"] = t
+        st["hbSeen"] = max(st.get("hbSeen") or 0, t)
         st.pop("hbWait", None)
         print(f"{name}: join code OK")
         return None
@@ -510,9 +539,14 @@ CHECKED_BEFORE = {
 
 
 def session_code(name, st):
-    """Was the mod's key (join code) of this session checked? For the leave line in sessions.csv."""
-    login, t = st.get("lastLogin"), st.get("hbLast")
-    return "checked" if has_mod(name) and t and login and abs(t - login) <= 180000 else "not checked"
+    """Was the mod's key (join code) of this session checked? For the leave line in sessions.csv.
+    Mirrors the live card: a pending or failed check, or a missing code message, is not checked -
+    never trust hbLast's nearness alone (a new login can fall within 3 min of an earlier code)."""
+    if not has_mod(name):
+        return "not checked"
+    if st.get("hbGone") or st.get("hbWait") or (st.get("hbFail") and st.get("hbFail") == st.get("lastLogin")):
+        return "not checked"
+    return "checked" if is_checked(st) else "not checked"
 
 
 def migrate_log():
