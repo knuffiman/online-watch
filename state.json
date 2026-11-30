@@ -11,9 +11,9 @@
       "total": 40742388,
       "counted": 1796034450925,
       "v": 2,
-      "statusAt": 1796063823575,
+      "statusAt": 1796064436192,
       "hbLeave": 1796034947597,
-      "offSeen": 1796063823575,
+      "offSeen": 1796064436192,
       "hbLast": 1796034445519,
       "hbFail": 1795550432577,
       "hbSeen": 1796034566473
@@ -22,19 +22,19 @@
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "Skyblock / Crystal Hollows",
-      "server": "Skyblock \u2013 Crystal Hollows",
+      "where": "Skyblock / Hub",
+      "server": "Skyblock \u2013 Hub",
       "lastLogin": 1796061065337,
       "lastLogout": 1796061037540,
       "total": 84474035,
       "counted": 1796061015423,
       "v": 2,
-      "statusAt": 1796063823760,
+      "statusAt": 1796064420698,
       "hbLeave": 1796060983882,
       "offSeen": 1796061059284,
       "hbLast": 1796061065337,
       "hbFail": 1796060843025,
-      "hbSeen": 1796061353930
+      "hbSeen": 1796064224839
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
@@ -47,9 +47,9 @@
       "total": 269924670,
       "counted": 1796037554319,
       "v": 2,
-      "statusAt": 1796063823950,
+      "statusAt": 1796064420921,
       "hbLeave": 1796046160705,
-      "offSeen": 1796063823950,
+      "offSeen": 1796064420921,
       "hbLast": 1796037554319,
       "hbFail": 1795761215490,
       "hbSeen": 1796039137503
@@ -80,7 +80,12 @@
     "498903": 1020,
     "498904": 1005,
     "498905": 1002,
-    "498906": 621
+    "498906": 789
   },
-  "live": "1577018450671444001"
+  "live": "1577018450671444001",
+  "failsafe": {
+    "rounds": 1,
+    "since": 1796064436464,
+    "why": "Knuffiman: HTTP 502; _gggaming: HTTP 502"
+  }
 }
