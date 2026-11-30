@@ -3,20 +3,19 @@
     "mrkioko": {
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
-      "online": true,
-      "where": "Skyblock / Hub",
-      "server": "Skyblock \u2013 Hub",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796074638042,
-      "lastLogout": 1796034947597,
-      "total": 40742388,
-      "counted": 1796034450925,
+      "lastLogout": 1796074959470,
+      "total": 41063816,
+      "counted": 1796074638042,
       "v": 2,
-      "statusAt": 1796074874923,
-      "hbLeave": 1796034947597,
-      "offSeen": 1796074635717,
+      "statusAt": 1796074961552,
+      "hbLeave": 1796074959470,
       "hbLast": 1796074638042,
       "hbFail": 1795550432577,
-      "hbSeen": 1796074675253
+      "hbSeen": 1796074927734
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,7 +28,7 @@
       "total": 90014570,
       "counted": 1796061065337,
       "v": 2,
-      "statusAt": 1796074875220,
+      "statusAt": 1796074959939,
       "hbLeave": 1796066605872,
       "offSeen": 1796074074832,
       "hbLast": 1796074073609,
@@ -47,9 +46,9 @@
       "total": 269924670,
       "counted": 1796037554319,
       "v": 2,
-      "statusAt": 1796074875301,
+      "statusAt": 1796074960021,
       "hbLeave": 1796046160705,
-      "offSeen": 1796074875301,
+      "offSeen": 1796074960021,
       "hbLast": 1796037554319,
       "hbFail": 1795761215490,
       "hbSeen": 1796039137503
@@ -80,7 +79,7 @@
     "498906": 1002,
     "498907": 1002,
     "498908": 1005,
-    "498909": 693
+    "498909": 717
   },
   "live": "1577074578402836485"
 }
