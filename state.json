@@ -11,9 +11,9 @@
       "total": 64791304,
       "counted": 1796127317835,
       "v": 2,
-      "statusAt": 1796141880614,
+      "statusAt": 1796142487813,
       "hbLeave": 1796137876426,
-      "offSeen": 1796141880614,
+      "offSeen": 1796142487813,
       "hbLast": 1796127317835,
       "hbFail": 1795550432577,
       "hbSeen": 1796137841788
@@ -29,30 +29,30 @@
       "total": 109116128,
       "counted": 1796129932145,
       "v": 2,
-      "statusAt": 1796141880703,
+      "statusAt": 1796142487898,
       "hbLeave": 1796066605872,
       "offSeen": 1796141817699,
       "hbLast": 1796141824221,
       "hbFail": 1796060843025,
-      "hbSeen": 1796141856629
+      "hbSeen": 1796142290434
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Combat 3",
-      "server": "Skyblock \u2013 The End",
+      "where": "Skyblock / Combat 1",
+      "server": "Skyblock \u2013 Spider's Den",
       "lastLogin": 1796130078144,
       "lastLogout": 1796130061814,
       "total": 270259091,
       "counted": 1796129954068,
       "v": 2,
-      "statusAt": 1796141881148,
+      "statusAt": 1796142488229,
       "hbLeave": 1796130061814,
       "offSeen": 1796130071365,
       "hbLast": 1796130078144,
       "hbFail": 1796129954068,
-      "hbSeen": 1796141763594
+      "hbSeen": 1796142317372
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "498925": 1032,
     "498926": 1023,
     "498927": 1032,
-    "498928": 309
+    "498928": 483
   },
   "live": "1577335283400188073"
 }
