@@ -3,20 +3,19 @@
     "mrkioko": {
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
-      "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796127317835,
-      "lastLogout": 1796127194166,
-      "total": 54232713,
-      "counted": 1796114025269,
+      "lastLogout": 1796137876426,
+      "total": 64791304,
+      "counted": 1796127317835,
       "v": 2,
-      "statusAt": 1796137641477,
-      "hbLeave": 1796127194166,
-      "offSeen": 1796127309640,
+      "statusAt": 1796137877370,
+      "hbLeave": 1796137876426,
       "hbLast": 1796127317835,
       "hbFail": 1795550432577,
-      "hbSeen": 1796137472041
+      "hbSeen": 1796137841788
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,7 +28,7 @@
       "total": 97376605,
       "counted": 1796074073609,
       "v": 2,
-      "statusAt": 1796137641811,
+      "statusAt": 1796137873261,
       "hbLeave": 1796066605872,
       "offSeen": 1796129921884,
       "hbLast": 1796129928261,
@@ -47,7 +46,7 @@
       "total": 270259091,
       "counted": 1796129954068,
       "v": 2,
-      "statusAt": 1796137641921,
+      "statusAt": 1796137873370,
       "hbLeave": 1796130061814,
       "offSeen": 1796130071365,
       "hbLast": 1796130078144,
@@ -80,7 +79,7 @@
     "498924": 1035,
     "498925": 1032,
     "498926": 1023,
-    "498927": 129
+    "498927": 195
   },
   "live": "1577335283400188073"
 }
