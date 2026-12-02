@@ -11,9 +11,9 @@
       "total": 64791304,
       "counted": 1796127317835,
       "v": 2,
-      "statusAt": 1796205787988,
+      "statusAt": 1796205798738,
       "hbLeave": 1796137876426,
-      "offSeen": 1796205787988,
+      "offSeen": 1796205798738,
       "hbLast": 1796127317835,
       "hbFail": 1795550432577,
       "hbSeen": 1796137841788
@@ -29,9 +29,9 @@
       "total": 129774154,
       "counted": 1796195981814,
       "v": 2,
-      "statusAt": 1796205788034,
+      "statusAt": 1796205798792,
       "hbLeave": 1796198870155,
-      "offSeen": 1796205788034,
+      "offSeen": 1796205798792,
       "hbLast": 1796195981171,
       "hbFail": 1796060843025,
       "hbSeen": 1796198832140
@@ -39,19 +39,19 @@
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1796190269748,
+      "online": true,
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
+      "lastLogin": 1796205798838,
       "lastLogout": 1796205789344,
       "total": 312156088,
       "counted": 1796190269748,
       "v": 2,
-      "statusAt": 1796205790682,
+      "statusAt": 1796205798838,
       "hbLeave": 1796205789344,
-      "hbLast": 1796190269748,
+      "hbLast": 1796205797800,
       "hbFail": 1796129954068,
-      "hbSeen": 1796205003673
+      "hbSeen": 1796205797800
     }
   },
   "req": {
@@ -79,7 +79,7 @@
     "498943": 1026,
     "498944": 1014,
     "498945": 1014,
-    "498946": 54
+    "498946": 57
   },
   "live": "1577595992575053877"
 }
