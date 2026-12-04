@@ -22,6 +22,7 @@ import com.google.gson.JsonParser;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.Session;
+import net.minecraft.client.options.ServerListEntry;
 import net.ornithemc.osl.entrypoints.api.client.ClientModInitializer;
 import net.ornithemc.osl.lifecycle.api.client.MinecraftClientEvents;
 import net.ornithemc.osl.networking.api.client.ClientConnectionEvents;
@@ -105,11 +106,19 @@ public class OnlineWatch implements ClientModInitializer {
 		LOG.info("Online Watch ready for {} account(s)", keys.size());
 	}
 
-	private void onConnect(Minecraft mc, String address) {
+	private void onConnect(Minecraft mc, String connected) {
+		if (mc == null) {
+			mc = Minecraft.getInstance();
+		}
+		// the address as typed in the server list or direct connect (e.g. mc.hypixel.net); OSL's own
+		// address comes from the network connection and is often only the resolved IP
+		ServerListEntry server = mc.getCurrentServerEntry();
+		String address = server != null && server.ip != null ? server.ip : connected;
 		if (address == null || !address.toLowerCase(Locale.ROOT).contains("hypixel.net")) {
+			LOG.info("Online Watch: {} is not Hypixel, nothing sent", address);
 			return;
 		}
-		Session session = (mc != null ? mc : Minecraft.getInstance()).getSession();
+		Session session = mc.getSession();
 		String name = session.getUsername();
 		if (name == null || !keys.containsKey(name.toLowerCase(Locale.ROOT))) {
 			if (name != null) {
