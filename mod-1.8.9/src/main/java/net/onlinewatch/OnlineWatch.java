@@ -224,6 +224,65 @@ public class OnlineWatch implements ClientModInitializer {
 
 	/** One HTTP request. Returns {status code as text, body}. */
 	private String[] http(String url, String method, String body, int timeoutMs) throws Exception {
+		try {
+			Class.forName("java.net.http.HttpClient");
+		} catch (ClassNotFoundException e) {
+			return httpOld(url, method, body, timeoutMs); // Java 8
+		}
+		return httpNew(url, method, body, timeoutMs);
+	}
+
+	/**
+	 * Java 11 and newer (OneClient, most launchers): java.net.http, which knows PATCH. Called by
+	 * reflection, because the jar is built for Java 8. HttpURLConnection cannot send PATCH there:
+	 * the trick that forces it on Java 8 is blocked by the module system.
+	 */
+	private static String[] httpNew(String url, String method, String body, int timeoutMs) throws Exception {
+		Class<?> clientClass = Class.forName("java.net.http.HttpClient");
+		Class<?> requestClass = Class.forName("java.net.http.HttpRequest");
+		Class<?> builderClass = Class.forName("java.net.http.HttpRequest$Builder");
+		Class<?> publisherClass = Class.forName("java.net.http.HttpRequest$BodyPublisher");
+		Class<?> publishersClass = Class.forName("java.net.http.HttpRequest$BodyPublishers");
+		Class<?> handlerClass = Class.forName("java.net.http.HttpResponse$BodyHandler");
+		Class<?> handlersClass = Class.forName("java.net.http.HttpResponse$BodyHandlers");
+		Class<?> responseClass = Class.forName("java.net.http.HttpResponse");
+
+		Object builder = requestClass.getMethod("newBuilder", java.net.URI.class).invoke(null, java.net.URI.create(url));
+		builderClass.getMethod("timeout", java.time.Duration.class).invoke(builder, java.time.Duration.ofMillis(timeoutMs));
+		builderClass.getMethod("header", String.class, String.class).invoke(builder, "User-Agent", "online-watch-mod/1.3-fabric");
+		Object publisher;
+		if (body != null) {
+			builderClass.getMethod("header", String.class, String.class).invoke(builder, "Content-Type", "application/json");
+			publisher = publishersClass.getMethod("ofString", String.class).invoke(null, body);
+		} else {
+			publisher = publishersClass.getMethod("noBody").invoke(null);
+		}
+		builderClass.getMethod("method", String.class, publisherClass).invoke(builder, method, publisher);
+		Object request = builderClass.getMethod("build").invoke(builder);
+		Object client = CLIENT[0];
+		if (client == null) {
+			Object cb = clientClass.getMethod("newBuilder").invoke(null);
+			Class<?> cbClass = Class.forName("java.net.http.HttpClient$Builder");
+			cbClass.getMethod("connectTimeout", java.time.Duration.class).invoke(cb, java.time.Duration.ofMillis(timeoutMs));
+			client = cbClass.getMethod("build").invoke(cb);
+			CLIENT[0] = client;
+		}
+		Object handler = handlersClass.getMethod("ofString").invoke(null);
+		Object response;
+		try {
+			response = clientClass.getMethod("send", requestClass, handlerClass).invoke(client, request, handler);
+		} catch (java.lang.reflect.InvocationTargetException e) {
+			throw e.getCause() instanceof Exception ? (Exception) e.getCause() : e;
+		}
+		int status = (Integer) responseClass.getMethod("statusCode").invoke(response);
+		Object text = responseClass.getMethod("body").invoke(response);
+		return new String[] { Integer.toString(status), text == null ? "" : text.toString() };
+	}
+
+	private static final Object[] CLIENT = new Object[1];
+
+	/** Java 8: HttpURLConnection, with PATCH forced in. */
+	private static String[] httpOld(String url, String method, String body, int timeoutMs) throws Exception {
 		HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
 		c.setConnectTimeout(timeoutMs);
 		c.setReadTimeout(timeoutMs);
