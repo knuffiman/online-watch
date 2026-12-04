@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "onlinewatch",
+	"version": "${version}",
+	"name": "Online Watch",
+	"description": "Sends a signed join and leave code for the watched accounts on Hypixel to the Online Watch bot (RATTER alarm).",
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client-init": [
+			"net.onlinewatch.OnlineWatch"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "1.8.9",
+		"osl-entrypoints": "*",
+		"osl-networking": "*",
+		"osl-lifecycle-events": "*"
+	}
+}

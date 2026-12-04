@@ -26,10 +26,8 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          # 25 for the Fabric mod, 8 for the Forge 1.8.9 mod (sets JAVA_HOME_8_X64 / JAVA_HOME_25_X64)
-          java-version: |
-            8
-            25
+          # both Fabric builds (26.x and the 1.8.9 Ornithe one, which compiles for Java 8)
+          java-version: "25"
       - name: Messages and mod settings
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
@@ -54,12 +52,10 @@ jobs:
             ./gradlew build --no-daemon -q -Pminecraft_version=$1 -Pfabric_api_version=$2
           done
           ls build/libs
-      - name: Build Forge (1.8.9, Java 8)
+      - name: Build Fabric 1.8.9 (Ornithe, as in OneClient)
         working-directory: mod-1.8.9
-        env:
-          JAVA_HOME: ${{ env.JAVA_HOME_8_X64 }}
         run: |
-          ./gradlew build --no-daemon
+          ./gradlew build --no-daemon -q
           ls build/libs
       - name: Put the jars into the mod message
         env:

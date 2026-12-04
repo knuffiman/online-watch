@@ -29,7 +29,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 IDS = HERE / "heartbeat.json"
-# every mod project's resources get the same settings (keys): Fabric and Forge 1.8.9
+# every mod project's resources get the same settings (keys): Fabric 26.x and Fabric 1.8.9
 PROPS = [HERE / "mod" / "src" / "main" / "resources" / "onlinewatch.properties",
          HERE / "mod-1.8.9" / "src" / "main" / "resources" / "onlinewatch.properties"]
 UA = {"User-Agent": "online-watch/1.1"}
@@ -235,13 +235,13 @@ def upload(jars, players):
     versions = ", ".join(a["filename"].removeprefix("onlinewatch-mc").removesuffix(".jar") for a in attachments)
     now = int(time.time())
     vlist = [a["filename"].removeprefix("onlinewatch-mc").removesuffix(".jar") for a in attachments]
-    forge = [v for v in vlist if v.startswith("1.8")]
+    old = [v for v in vlist if v.startswith("1.8")]
     fabric = [v for v in vlist if not v.startswith("1.8")]
     how = []
     if fabric:
         how.append(f"Minecraft **{', '.join(fabric)}** (Fabric): needs Fabric API")
-    if forge:
-        how.append(f"Minecraft **{', '.join(forge)}** (Forge): needs nothing else")
+    if old:
+        how.append(f"Minecraft **{', '.join(old)}** (Fabric/Ornithe, e.g. OneClient): needs OSL, which OneClient has")
     content = (f"🧩 **Online Watch mod** – one jar for all accounts: {', '.join(players)}\n"
                + "; ".join(how) + ".\nTake the jar for your Minecraft version, put it into your `mods` "
                "folder and play with any of these accounts. Replace older Online Watch jars. "

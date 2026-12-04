@@ -1,13 +1,13 @@
 name: Mod build check
 
-# Builds the Forge 1.8.9 mod only, without secrets and without touching the Discord channel.
-# Just to check that the 1.8.9 toolchain compiles; the real "Build mod" workflow ships the jars.
+# Builds the Fabric 1.8.9 mod (Ornithe) only, without secrets and without touching the Discord
+# channel. Just to check that the 1.8.9 toolchain compiles; the real "Build mod" workflow ships the jars.
 
 on:
   workflow_dispatch:
 
 jobs:
-  forge:
+  fabric-1-8-9:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -15,8 +15,8 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: "8"
-      - name: Build Forge 1.8.9
+          java-version: "25"
+      - name: Build Fabric 1.8.9 (Ornithe)
         working-directory: mod-1.8.9
         run: ./gradlew build --no-daemon --stacktrace
       - run: ls -l mod-1.8.9/build/libs

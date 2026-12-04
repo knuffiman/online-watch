@@ -21,19 +21,17 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.multiplayer.ServerData;
-import net.minecraftforge.common.MinecraftForge;
-import net.minecraftforge.fml.common.FMLCommonHandler;
-import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.common.event.FMLInitializationEvent;
-import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
-import net.minecraftforge.fml.common.network.FMLNetworkEvent;
+import net.minecraft.client.Session;
+import net.ornithemc.osl.entrypoints.api.client.ClientModInitializer;
+import net.ornithemc.osl.lifecycle.api.client.MinecraftClientEvents;
+import net.ornithemc.osl.networking.api.client.ClientConnectionEvents;
 
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 /**
- * Online Watch for Minecraft 1.8.9 (Forge): the same behaviour as the Fabric mod. One mod for
+ * Online Watch for Minecraft 1.8.9 on Fabric (Ornithe, as in OneClient's 1.8.9 Fabric instances):
+ * the same behaviour as the mod for the new versions. One mod for
  * every watched account. Whoever plays with it, on whichever watched account, sends a signed code
  * for that account into ONE shared message in a hidden Discord channel: once when connecting to
  * Hypixel (an internal server switch stays on the same connection and sends nothing) and once when
@@ -45,11 +43,10 @@ import org.apache.logging.log4j.Logger;
  * workflow (onlinewatch.properties); the jar is only handed out in the hidden channel.
  *
  * Java 8: no java.net.http (HttpURLConnection instead), no HexFormat (hex by hand), and the old
- * Gson that Forge 1.8.9 ships (new JsonParser().parse, not JsonParser.parseString).
+ * Gson that Minecraft 1.8.9 ships (new JsonParser().parse, not JsonParser.parseString). The
+ * connection and shutdown events come from the Ornithe Standard Libraries (OSL).
  */
-@Mod(modid = OnlineWatch.MODID, name = "Online Watch", version = "1.3.0", clientSideOnly = true,
-     acceptedMinecraftVersions = "[1.8.9]")
-public class OnlineWatch {
+public class OnlineWatch implements ClientModInitializer {
 	public static final String MODID = "onlinewatch";
 	private static final Logger LOG = LogManager.getLogger("OnlineWatch");
 	private static final Charset UTF8 = Charset.forName("UTF-8");
@@ -65,8 +62,8 @@ public class OnlineWatch {
 	private String currentId;
 	private String joinCode;
 
-	@Mod.EventHandler
-	public void init(FMLInitializationEvent event) {
+	@Override
+	public void initClient() {
 		Properties p = new Properties();
 		InputStream in = OnlineWatch.class.getResourceAsStream("/onlinewatch.properties");
 		if (in == null) {
@@ -94,10 +91,13 @@ public class OnlineWatch {
 			LOG.warn("Online Watch: settings incomplete, nothing will be sent");
 			return;
 		}
-		// ClientConnectedToServerEvent fires once per connection to a server; a Hypixel internal
-		// server switch stays on the same connection, so it does not fire again.
-		MinecraftForge.EVENT_BUS.register(this);
-		FMLCommonHandler.instance().bus().register(this);
+		// LOGIN fires once per connection to a server; a Hypixel internal server switch stays on the
+		// same connection, so it does not fire again
+		ClientConnectionEvents.LOGIN.register(ctx -> onConnect(ctx.minecraft(), ctx.serverAddress()));
+		// the leave code as early as possible: leaving the server, the game closing, or Java
+		// shutting down (whichever comes first, the others then find nothing left to send)
+		ClientConnectionEvents.DISCONNECT.register(ctx -> onLeave());
+		MinecraftClientEvents.STOP.register(mc -> onLeave());
 		// the game closing: send the leave code before Java shuts down
 		Runtime.getRuntime().addShutdownHook(new Thread(new Runnable() {
 			public void run() { onLeave(); }
@@ -105,22 +105,19 @@ public class OnlineWatch {
 		LOG.info("Online Watch ready for {} account(s)", keys.size());
 	}
 
-	@SubscribeEvent
-	public void onConnect(FMLNetworkEvent.ClientConnectedToServerEvent event) {
-		Minecraft mc = Minecraft.getMinecraft();
-		ServerData server = mc.getCurrentServerData();
-		if (server == null || server.serverIP == null
-				|| !server.serverIP.toLowerCase(Locale.ROOT).contains("hypixel.net")) {
+	private void onConnect(Minecraft mc, String address) {
+		if (address == null || !address.toLowerCase(Locale.ROOT).contains("hypixel.net")) {
 			return;
 		}
-		String name = mc.getSession().getProfile().getName();
+		Session session = (mc != null ? mc : Minecraft.getInstance()).getSession();
+		String name = session.getUsername();
 		if (name == null || !keys.containsKey(name.toLowerCase(Locale.ROOT))) {
 			if (name != null) {
 				LOG.info("Online Watch: {} is not one of the watched accounts, nothing sent", name);
 			}
 			return;
 		}
-		UUID uuid = mc.getSession().getProfile().getId();
+		UUID uuid = session.getProfile().getId();
 		if (uuid == null) {
 			return; // offline profile with no UUID: cannot join Hypixel anyway
 		}
@@ -147,11 +144,6 @@ public class OnlineWatch {
 				}
 			}
 		}, "onlinewatch-join").start();
-	}
-
-	@SubscribeEvent
-	public void onDisconnect(FMLNetworkEvent.ClientDisconnectionFromServerEvent event) {
-		onLeave();
 	}
 
 	private void onLeave() {
@@ -226,7 +218,7 @@ public class OnlineWatch {
 		HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
 		c.setConnectTimeout(timeoutMs);
 		c.setReadTimeout(timeoutMs);
-		c.setRequestProperty("User-Agent", "online-watch-mod/1.3");
+		c.setRequestProperty("User-Agent", "online-watch-mod/1.3-fabric");
 		// Discord allows PATCH; HttpURLConnection only knows a fixed set, so set it via reflection
 		setMethod(c, method);
 		if (body != null) {

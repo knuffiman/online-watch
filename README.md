@@ -23,9 +23,9 @@ Starten oder neu starten: Actions → Online Watch → Run workflow (wartet, bis
 (Zeit in deutscher Zeit, Spieler, Ereignis, Modus beim Join, Spielzeit beim Leave, und beim Leave in `key`, ob der
 Key – der Join-Code der Mod – für diese Session geprüft wurde: `checked` oder `not checked`). Die Codes selbst kommen nie in den Kanal.
 
-**RATTER-Alarm mit Mod** ([`mod/`](mod), Minecraft 26.2 oder 26.1.2, Fabric): **Eine** Mod für alle Accounts – wer mit ihr
+**RATTER-Alarm mit Mod** ([`mod/`](mod), Minecraft 26.2 oder 26.1.2, Fabric; [`mod-1.8.9/`](mod-1.8.9), Minecraft 1.8.9, Fabric/Ornithe wie in OneClient): **Eine** Mod für alle Accounts – wer mit ihr
 auf einem der Accounts spielt, schickt beim Beitreten auf Hypixel und beim Verlassen einen signierten Code in **eine gemeinsame
 Code-Nachricht** im versteckten Discord-Kanal (jeder Account hat dort seinen Eintrag; die Nachricht nicht löschen). Sieht der Bot
 einen neuen Login und ist dann kein passender Join-Code da, gibt es sofort einen RATTER-Alarm (für alle Accounts in
 `heartbeat.json`). Einrichten: Secret `HEARTBEAT_WEBHOOK` (Webhook des versteckten Kanals), dann Actions → Build mod → Run workflow.
-Beide Jars (26.2 und 26.1.2) landen in **einer Mod-Nachricht**, die bei jedem Build bearbeitet wird – nie auf GitHub.
+Alle Jars (26.2, 26.1.2 und 1.8.9) landen in **einer Mod-Nachricht**, die bei jedem Build bearbeitet wird – nie auf GitHub.
