@@ -26,7 +26,10 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: "25"
+          # 25 for the Fabric mod, 8 for the Forge 1.8.9 mod (sets JAVA_HOME_8_X64 / JAVA_HOME_25_X64)
+          java-version: |
+            8
+            25
       - name: Messages and mod settings
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
@@ -42,7 +45,7 @@ jobs:
             git commit -m "heartbeat: shared code message and mod message"
             for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
-      - name: Build
+      - name: Build Fabric (26.x, Java 25)
         working-directory: mod
         run: |
           # Minecraft version and the Fabric API for it
@@ -51,11 +54,21 @@ jobs:
             ./gradlew build --no-daemon -q -Pminecraft_version=$1 -Pfabric_api_version=$2
           done
           ls build/libs
+      - name: Build Forge (1.8.9, Java 8)
+        working-directory: mod-1.8.9
+        env:
+          JAVA_HOME: ${{ env.JAVA_HOME_8_X64 }}
+        run: |
+          ./gradlew build --no-daemon
+          ls build/libs
       - name: Put the jars into the mod message
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           HEARTBEAT_WEBHOOK: ${{ secrets.HEARTBEAT_WEBHOOK }}
           PLAYERS: ${{ inputs.players || vars.PLAYERS }}
         run: |
-          python3 heartbeat.py upload mod/build/libs/onlinewatch-*+mc26.2.jar mod/build/libs/onlinewatch-*+mc26.1.2.jar
-          rm -f mod/src/main/resources/onlinewatch.properties
+          python3 heartbeat.py upload \
+            mod/build/libs/onlinewatch-*+mc26.2.jar \
+            mod/build/libs/onlinewatch-*+mc26.1.2.jar \
+            mod-1.8.9/build/libs/onlinewatch-*+mc1.8.9.jar
+          rm -f mod/src/main/resources/onlinewatch.properties mod-1.8.9/src/main/resources/onlinewatch.properties

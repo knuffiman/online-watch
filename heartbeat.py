@@ -29,7 +29,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 IDS = HERE / "heartbeat.json"
-PROPS = HERE / "mod" / "src" / "main" / "resources" / "onlinewatch.properties"
+# every mod project's resources get the same settings (keys): Fabric and Forge 1.8.9
+PROPS = [HERE / "mod" / "src" / "main" / "resources" / "onlinewatch.properties",
+         HERE / "mod-1.8.9" / "src" / "main" / "resources" / "onlinewatch.properties"]
 UA = {"User-Agent": "online-watch/1.1"}
 CODES_NOTE = ("🔒 **Online Watch – codes of all accounts.** The mod writes the join and leave codes into "
               "this message. **Do not delete or edit it** – without it no code arrives and the bot cannot "
@@ -213,7 +215,10 @@ def setup(players):
     IDS.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
     lines = [f"webhook={hook()}", f"message={data['codes']}", "players=" + ",".join(players)]
     lines += [f"key.{p.lower()}={key(p).hex()}" for p in players]
-    PROPS.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    text = "\n".join(lines) + "\n"
+    for path in PROPS:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
 
 
 def upload(jars, players):
@@ -229,10 +234,18 @@ def upload(jars, players):
         attachments.append({"id": i, "filename": f"onlinewatch-mc{mc}.jar"})
     versions = ", ".join(a["filename"].removeprefix("onlinewatch-mc").removesuffix(".jar") for a in attachments)
     now = int(time.time())
-    content = (f"🧩 **Online Watch mod** (Fabric) – one jar for all accounts: {', '.join(players)}\n"
-               f"Minecraft **{versions}**: take the jar of your version, put it into your `mods` folder "
-               "(Fabric API is needed too) and play with any of these accounts. Replace older Online "
-               f"Watch jars. Do not share it outside this channel.\nBuilt <t:{now}:f>.")
+    vlist = [a["filename"].removeprefix("onlinewatch-mc").removesuffix(".jar") for a in attachments]
+    forge = [v for v in vlist if v.startswith("1.8")]
+    fabric = [v for v in vlist if not v.startswith("1.8")]
+    how = []
+    if fabric:
+        how.append(f"Minecraft **{', '.join(fabric)}** (Fabric): needs Fabric API")
+    if forge:
+        how.append(f"Minecraft **{', '.join(forge)}** (Forge): needs nothing else")
+    content = (f"🧩 **Online Watch mod** – one jar for all accounts: {', '.join(players)}\n"
+               + "; ".join(how) + ".\nTake the jar for your Minecraft version, put it into your `mods` "
+               "folder and play with any of these accounts. Replace older Online Watch jars. "
+               f"Do not share it outside this channel.\nBuilt <t:{now}:f>.")
     payload = json.dumps({"content": content, "attachments": attachments})
     data = (f"--{boundary}\r\nContent-Disposition: form-data; name=\"payload_json\"\r\n"
             f"Content-Type: application/json\r\n\r\n{payload}\r\n").encode()

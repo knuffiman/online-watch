@@ -1,0 +1,330 @@
+package net.onlinewatch;
+
+import java.io.ByteArrayOutputStream;
+import java.io.InputStream;
+import java.io.OutputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.nio.charset.Charset;
+import java.security.SecureRandom;
+import java.util.HashMap;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Properties;
+import java.util.UUID;
+
+import javax.crypto.Mac;
+import javax.crypto.spec.SecretKeySpec;
+
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParser;
+
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.multiplayer.ServerData;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.fml.common.FMLCommonHandler;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.common.event.FMLInitializationEvent;
+import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
+import net.minecraftforge.fml.common.network.FMLNetworkEvent;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+/**
+ * Online Watch for Minecraft 1.8.9 (Forge): the same behaviour as the Fabric mod. One mod for
+ * every watched account. Whoever plays with it, on whichever watched account, sends a signed code
+ * for that account into ONE shared message in a hidden Discord channel: once when connecting to
+ * Hypixel (an internal server switch stays on the same connection and sends nothing) and once when
+ * leaving (disconnecting or closing the game).
+ *
+ * The message content is {"<account>": {"join": code, "leave": code}, ...}: the mod reads it,
+ * changes only its own account's entry and writes it back, so the accounts never overwrite each
+ * other. The webhook, the message id and every account's key are built into the jar by the GitHub
+ * workflow (onlinewatch.properties); the jar is only handed out in the hidden channel.
+ *
+ * Java 8: no java.net.http (HttpURLConnection instead), no HexFormat (hex by hand), and the old
+ * Gson that Forge 1.8.9 ships (new JsonParser().parse, not JsonParser.parseString).
+ */
+@Mod(modid = OnlineWatch.MODID, name = "Online Watch", version = "1.3.0", clientSideOnly = true,
+     acceptedMinecraftVersions = "[1.8.9]")
+public class OnlineWatch {
+	public static final String MODID = "onlinewatch";
+	private static final Logger LOG = LogManager.getLogger("OnlineWatch");
+	private static final Charset UTF8 = Charset.forName("UTF-8");
+	private static final SecureRandom RANDOM = new SecureRandom();
+	private static final char[] HEX = "0123456789abcdef".toCharArray();
+
+	private String webhook;
+	private String message;
+	private final Map<String, byte[]> keys = new HashMap<String, byte[]>();
+
+	// the account on Hypixel right now (null when not connected there) and its join code
+	private String current;
+	private String currentId;
+	private String joinCode;
+
+	@Mod.EventHandler
+	public void init(FMLInitializationEvent event) {
+		Properties p = new Properties();
+		InputStream in = OnlineWatch.class.getResourceAsStream("/onlinewatch.properties");
+		if (in == null) {
+			LOG.warn("Online Watch: no onlinewatch.properties in the jar, nothing will be sent");
+			return;
+		}
+		try {
+			p.load(in);
+		} catch (Exception e) {
+			LOG.warn("Online Watch: could not read its settings", e);
+			return;
+		} finally {
+			try { in.close(); } catch (Exception ignored) { }
+		}
+		webhook = p.getProperty("webhook", "").split("\\?")[0];
+		message = p.getProperty("message", "");
+		for (String name : p.getProperty("players", "").split(",")) {
+			String n = name.trim().toLowerCase(Locale.ROOT);
+			String key = p.getProperty("key." + n, "");
+			if (!n.isEmpty() && !key.isEmpty()) {
+				keys.put(n, unhex(key));
+			}
+		}
+		if (webhook.isEmpty() || message.isEmpty() || keys.isEmpty()) {
+			LOG.warn("Online Watch: settings incomplete, nothing will be sent");
+			return;
+		}
+		// ClientConnectedToServerEvent fires once per connection to a server; a Hypixel internal
+		// server switch stays on the same connection, so it does not fire again.
+		MinecraftForge.EVENT_BUS.register(this);
+		FMLCommonHandler.instance().bus().register(this);
+		// the game closing: send the leave code before Java shuts down
+		Runtime.getRuntime().addShutdownHook(new Thread(new Runnable() {
+			public void run() { onLeave(); }
+		}, "onlinewatch-leave"));
+		LOG.info("Online Watch ready for {} account(s)", keys.size());
+	}
+
+	@SubscribeEvent
+	public void onConnect(FMLNetworkEvent.ClientConnectedToServerEvent event) {
+		Minecraft mc = Minecraft.getMinecraft();
+		ServerData server = mc.getCurrentServerData();
+		if (server == null || server.serverIP == null
+				|| !server.serverIP.toLowerCase(Locale.ROOT).contains("hypixel.net")) {
+			return;
+		}
+		String name = mc.getSession().getProfile().getName();
+		if (name == null || !keys.containsKey(name.toLowerCase(Locale.ROOT))) {
+			if (name != null) {
+				LOG.info("Online Watch: {} is not one of the watched accounts, nothing sent", name);
+			}
+			return;
+		}
+		UUID uuid = mc.getSession().getProfile().getId();
+		if (uuid == null) {
+			return; // offline profile with no UUID: cannot join Hypixel anyway
+		}
+		final String who = name;
+		final JsonObject entry = new JsonObject();
+		synchronized (this) {
+			current = name;
+			currentId = uuid.toString().replace("-", "");
+			joinCode = code(name, currentId, null);
+			entry.add("join", new JsonParser().parse(joinCode));
+		}
+		// in the background: joining never waits for Discord
+		new Thread(new Runnable() {
+			public void run() {
+				for (int tries = 3; tries > 0; tries--) {
+					String failed = write(who, entry, 15000);
+					if (failed == null) {
+						LOG.info("Online Watch: join code sent");
+						return;
+					}
+					LOG.warn("Online Watch: sending the join code failed ({}){}", failed,
+							tries > 1 ? ", trying again" : "");
+					sleep(5000);
+				}
+			}
+		}, "onlinewatch-join").start();
+	}
+
+	@SubscribeEvent
+	public void onDisconnect(FMLNetworkEvent.ClientDisconnectionFromServerEvent event) {
+		onLeave();
+	}
+
+	private void onLeave() {
+		final String name;
+		final JsonObject entry = new JsonObject();
+		synchronized (this) { // once per session, whichever hook comes first
+			name = current;
+			if (name == null) {
+				return; // not on Hypixel with a watched account, or already sent
+			}
+			current = null;
+			entry.add("join", new JsonParser().parse(joinCode));
+			entry.add("leave", new JsonParser().parse(code(name, currentId, "leave")));
+		}
+		// right away and waiting for it (at most a few seconds): when the game is being closed, a
+		// request in the background would die with it
+		String failed = write(name, entry, 4000);
+		if (failed == null) {
+			LOG.info("Online Watch: leave code sent");
+			return;
+		}
+		LOG.warn("Online Watch: leave code not sent ({}), trying again in the background", failed);
+		// the game is still running (left the server, not closed): two more tries
+		new Thread(new Runnable() {
+			public void run() {
+				for (int tries = 2; tries > 0; tries--) {
+					sleep(5000);
+					String again = write(name, entry, 15000);
+					if (again == null) {
+						LOG.info("Online Watch: leave code sent");
+						return;
+					}
+					LOG.warn("Online Watch: sending the leave code failed ({})", again);
+				}
+			}
+		}, "onlinewatch-leave-retry").start();
+	}
+
+	/**
+	 * Puts the account's entry into the shared message: reads the message, changes only this
+	 * account's entry, writes it back. Returns null when done, else why not (Discord's answer).
+	 */
+	private String write(String name, JsonObject entry, int timeoutMs) {
+		String url = webhook + "/messages/" + message;
+		try {
+			String[] got = http(url, "GET", null, timeoutMs);
+			if (got[0].charAt(0) != '2') {
+				return why(got);
+			}
+			JsonObject all = new JsonObject();
+			try {
+				String content = new JsonParser().parse(got[1]).getAsJsonObject().get("content").getAsString();
+				JsonElement parsed = new JsonParser().parse(content);
+				if (parsed.isJsonObject()) {
+					all = parsed.getAsJsonObject();
+				}
+			} catch (Exception e) {
+				// empty or not JSON yet: start with this account only
+			}
+			all.add(name.toLowerCase(Locale.ROOT), entry);
+			JsonObject body = new JsonObject();
+			body.addProperty("content", all.toString());
+			String[] put = http(url, "PATCH", body.toString(), timeoutMs);
+			return put[0].charAt(0) == '2' ? null : why(put);
+		} catch (Exception e) {
+			return e.toString();
+		}
+	}
+
+	/** One HTTP request. Returns {status code as text, body}. */
+	private String[] http(String url, String method, String body, int timeoutMs) throws Exception {
+		HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+		c.setConnectTimeout(timeoutMs);
+		c.setReadTimeout(timeoutMs);
+		c.setRequestProperty("User-Agent", "online-watch-mod/1.3");
+		// Discord allows PATCH; HttpURLConnection only knows a fixed set, so set it via reflection
+		setMethod(c, method);
+		if (body != null) {
+			c.setDoOutput(true);
+			c.setRequestProperty("Content-Type", "application/json");
+			byte[] out = body.getBytes(UTF8);
+			OutputStream os = c.getOutputStream();
+			try {
+				os.write(out);
+			} finally {
+				os.close();
+			}
+		}
+		int status = c.getResponseCode();
+		InputStream is = status / 100 == 2 ? c.getInputStream() : c.getErrorStream();
+		String text = is == null ? "" : read(is);
+		c.disconnect();
+		return new String[] { Integer.toString(status), text };
+	}
+
+	private static void setMethod(HttpURLConnection c, String method) throws Exception {
+		try {
+			c.setRequestMethod(method);
+		} catch (java.net.ProtocolException e) {
+			// PATCH is not in HttpURLConnection's list: force the field
+			java.lang.reflect.Field m = HttpURLConnection.class.getDeclaredField("method");
+			m.setAccessible(true);
+			m.set(c, method);
+		}
+	}
+
+	private static String read(InputStream is) throws Exception {
+		ByteArrayOutputStream bos = new ByteArrayOutputStream();
+		byte[] buf = new byte[4096];
+		int n;
+		while ((n = is.read(buf)) != -1) {
+			bos.write(buf, 0, n);
+		}
+		is.close();
+		return new String(bos.toByteArray(), UTF8);
+	}
+
+	/** Status and Discord's own reason (e.g. "Unknown Message"), plus which message was meant. */
+	private String why(String[] res) {
+		String reason = res[1] == null ? "" : res[1].replaceAll("\\s+", " ");
+		if (reason.length() > 200) {
+			reason = reason.substring(0, 200);
+		}
+		return res[0] + " " + reason + " - message " + message;
+	}
+
+	/** A signed code: name, uuid, time, a random nonce and (for a leave) the event. */
+	private String code(String name, String id, String event) {
+		long time = System.currentTimeMillis();
+		byte[] nonce = new byte[12];
+		RANDOM.nextBytes(nonce);
+		String n = hex(nonce);
+		String text = name + "|" + id + "|" + time + "|" + n + (event == null ? "" : "|" + event);
+		String sig = sign(keys.get(name.toLowerCase(Locale.ROOT)), text);
+		return "{\"p\":\"" + name + "\",\"u\":\"" + id + "\",\"t\":" + time + ",\"n\":\"" + n + "\""
+				+ (event == null ? "" : ",\"e\":\"" + event + "\"") + ",\"sig\":\"" + sig + "\"}";
+	}
+
+	private static String sign(byte[] key, String text) {
+		try {
+			Mac mac = Mac.getInstance("HmacSHA256");
+			mac.init(new SecretKeySpec(key, "HmacSHA256"));
+			return hex(mac.doFinal(text.getBytes(UTF8)));
+		} catch (Exception e) {
+			throw new IllegalStateException(e);
+		}
+	}
+
+	private static String hex(byte[] bytes) {
+		char[] out = new char[bytes.length * 2];
+		for (int i = 0; i < bytes.length; i++) {
+			int v = bytes[i] & 0xFF;
+			out[i * 2] = HEX[v >>> 4];
+			out[i * 2 + 1] = HEX[v & 0x0F];
+		}
+		return new String(out);
+	}
+
+	private static byte[] unhex(String s) {
+		int len = s.length();
+		byte[] out = new byte[len / 2];
+		for (int i = 0; i < out.length; i++) {
+			out[i] = (byte) ((Character.digit(s.charAt(i * 2), 16) << 4)
+					+ Character.digit(s.charAt(i * 2 + 1), 16));
+		}
+		return out;
+	}
+
+	private static void sleep(long ms) {
+		try {
+			Thread.sleep(ms);
+		} catch (InterruptedException e) {
+			Thread.currentThread().interrupt();
+		}
+	}
+}

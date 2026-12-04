@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "onlinewatch",
+    "name": "Online Watch",
+    "description": "One mod for all watched accounts: sends a signed code when joining and leaving Hypixel, so the Online Watch bot knows it was you and not someone with your stolen login.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["online-watch"],
+    "clientSideOnly": true
+  }
+]
