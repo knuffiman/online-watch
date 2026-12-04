@@ -11,9 +11,9 @@
       "total": 93988287,
       "counted": 1796322855454,
       "v": 2,
-      "statusAt": 1796401974739,
+      "statusAt": 1796402274552,
       "hbLeave": 1796324253589,
-      "offSeen": 1796401974739,
+      "offSeen": 1796402274552,
       "hbLast": 1796322855454,
       "hbFail": 1795550432577,
       "hbSeen": 1796324190746
@@ -22,37 +22,36 @@
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "Skyblock / Hub",
-      "server": "Skyblock \u2013 Hub",
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
       "lastLogin": 1796398968485,
       "lastLogout": 1796388066561,
       "total": 176646432,
       "counted": 1796385490939,
       "v": 2,
-      "statusAt": 1796401974824,
+      "statusAt": 1796402274650,
       "hbLeave": 1796336091449,
       "offSeen": 1796398957950,
       "hbLast": 1796398957719,
       "hbFail": 1796231783814,
-      "hbSeen": 1796399110157
+      "hbSeen": 1796402157547
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": true,
-      "where": "Duels / Duels Parkour Eight",
-      "server": "Duels \u2013 Duels Parkour Eight \u2013 Atlantis",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796400572692,
-      "lastLogout": 1796400254557,
-      "total": 395955837,
-      "counted": 1796374510502,
+      "lastLogout": 1796402278570,
+      "total": 397661715,
+      "counted": 1796400572692,
       "v": 2,
-      "statusAt": 1796401975185,
-      "hbLeave": 1796374495411,
-      "offSeen": 1796400560921,
+      "statusAt": 1796402280347,
+      "hbLeave": 1796402278570,
       "hbLast": 1796400569044,
       "hbFail": 1796129954068,
-      "hbSeen": 1796401342041
+      "hbSeen": 1796402148840
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "498997": 1017,
     "498998": 1020,
     "498999": 1017,
-    "499000": 558
+    "499000": 642
   },
   "live": "1578378022195564632"
 }
