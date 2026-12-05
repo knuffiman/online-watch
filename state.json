@@ -11,9 +11,9 @@
       "total": 109449856,
       "counted": 1796490959121,
       "v": 2,
-      "statusAt": 1796498281845,
+      "statusAt": 1796498887248,
       "hbLeave": 1796496355049,
-      "offSeen": 1796498281845,
+      "offSeen": 1796498887248,
       "hbLast": 1796490958998,
       "hbFail": 1795550432577,
       "hbSeen": 1796495321361
@@ -29,30 +29,30 @@
       "total": 213513648,
       "counted": 1796493883488,
       "v": 2,
-      "statusAt": 1796498281911,
+      "statusAt": 1796498887299,
       "hbLeave": 1796493893736,
       "offSeen": 1796493988087,
       "hbLast": 1796493983031,
       "hbFail": 1796410850648,
-      "hbSeen": 1796498062580
+      "hbSeen": 1796498676713
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Fishing 1",
-      "server": "Skyblock \u2013 Backwater Bayou",
+      "where": "Skyblock / Dynamic",
+      "server": "Skyblock \u2013 Private Island",
       "lastLogin": 1796451413561,
       "lastLogout": 1796419192999,
       "total": 414309001,
       "counted": 1796411942622,
       "v": 2,
-      "statusAt": 1796498282094,
+      "statusAt": 1796498887612,
       "hbLeave": 1796419192999,
       "offSeen": 1796451411125,
       "hbLast": 1796451413561,
       "hbFail": 1796404800780,
-      "hbSeen": 1796498257833
+      "hbSeen": 1796498564626
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "499024": 1014,
     "499025": 1002,
     "499026": 1002,
-    "499027": 303
+    "499027": 471
   },
   "live": "1578812514819637301"
 }
