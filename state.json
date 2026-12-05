@@ -4,37 +4,36 @@
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
       "online": true,
-      "where": "Skyblock / Hub",
-      "server": "Skyblock \u2013 Hub",
+      "where": "Skyblock / Fishing 1",
+      "server": "Skyblock \u2013 Backwater Bayou",
       "lastLogin": 1796481220868,
       "lastLogout": 1796480899268,
       "total": 94466624,
       "counted": 1796480857910,
       "v": 2,
-      "statusAt": 1796483055148,
+      "statusAt": 1796483370990,
       "hbLeave": 1796480899268,
       "offSeen": 1796481215646,
       "hbLast": 1796481220868,
       "hbFail": 1795550432577,
-      "hbSeen": 1796482786354
+      "hbSeen": 1796483311490
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": true,
-      "where": "Skyblock / Hub",
-      "server": "Skyblock \u2013 Hub",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796466082910,
-      "lastLogout": 1796429193823,
-      "total": 196223470,
-      "counted": 1796423641907,
+      "lastLogout": 1796483362840,
+      "total": 213503400,
+      "counted": 1796466082910,
       "v": 2,
-      "statusAt": 1796483055596,
-      "hbLeave": 1796421264139,
-      "offSeen": 1796466087186,
+      "statusAt": 1796483373449,
+      "hbLeave": 1796483362840,
       "hbLast": 1796466082910,
       "hbFail": 1796410850648,
-      "hbSeen": 1796482860628
+      "hbSeen": 1796483344506
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
@@ -47,12 +46,12 @@
       "total": 414309001,
       "counted": 1796411942622,
       "v": 2,
-      "statusAt": 1796483055697,
+      "statusAt": 1796483371963,
       "hbLeave": 1796419192999,
       "offSeen": 1796451411125,
       "hbLast": 1796451413561,
       "hbFail": 1796404800780,
-      "hbSeen": 1796482983370
+      "hbSeen": 1796483296692
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "499020": 1029,
     "499021": 1029,
     "499022": 1026,
-    "499023": 75
+    "499023": 165
   },
   "live": "1578725647759573067"
 }
