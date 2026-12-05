@@ -11,12 +11,12 @@
       "total": 94466624,
       "counted": 1796480857910,
       "v": 2,
-      "statusAt": 1796481845400,
+      "statusAt": 1796482447572,
       "hbLeave": 1796480899268,
       "offSeen": 1796481215646,
       "hbLast": 1796481220868,
       "hbFail": 1795550432577,
-      "hbSeen": 1796481245944
+      "hbSeen": 1796482141221
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,7 +29,7 @@
       "total": 196223470,
       "counted": 1796423641907,
       "v": 2,
-      "statusAt": 1796481845688,
+      "statusAt": 1796482447852,
       "hbLeave": 1796421264139,
       "offSeen": 1796466087186,
       "hbLast": 1796466082910,
@@ -40,19 +40,19 @@
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Duels / Lobby",
-      "server": "Duels \u2013 Lobby",
+      "where": "Duels / Duels Parkour Eight",
+      "server": "Duels \u2013 Duels Parkour Eight \u2013 Castle",
       "lastLogin": 1796451413561,
       "lastLogout": 1796419192999,
       "total": 414309001,
       "counted": 1796411942622,
       "v": 2,
-      "statusAt": 1796481845776,
+      "statusAt": 1796482447953,
       "hbLeave": 1796419192999,
       "offSeen": 1796451411125,
       "hbLast": 1796451413561,
       "hbFail": 1796404800780,
-      "hbSeen": 1796481619411
+      "hbSeen": 1796482372809
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "499019": 1032,
     "499020": 1029,
     "499021": 1029,
-    "499022": 756
+    "499022": 927
   },
   "live": "1578725647759573067"
 }
