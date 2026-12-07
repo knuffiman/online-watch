@@ -3,17 +3,16 @@
     "mrkioko": {
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
-      "online": true,
-      "where": "Skyblock / Combat 3",
-      "server": "Skyblock \u2013 The End",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796613083683,
-      "lastLogout": 1796502618302,
-      "total": 110467179,
-      "counted": 1796501600979,
+      "lastLogout": 1796625305872,
+      "total": 122689368,
+      "counted": 1796613083683,
       "v": 2,
-      "statusAt": 1796624982658,
-      "hbLeave": 1796502618302,
-      "offSeen": 1796613081221,
+      "statusAt": 1796625306413,
+      "hbLeave": 1796625305872,
       "hbLast": 1796613083683,
       "hbFail": 1795550432577,
       "hbSeen": 1796624612432
@@ -29,9 +28,9 @@
       "total": 266674760,
       "counted": 1796589484012,
       "v": 2,
-      "statusAt": 1796624982871,
+      "statusAt": 1796625303858,
       "hbLeave": 1796594955931,
-      "offSeen": 1796624982871,
+      "offSeen": 1796625303858,
       "hbLast": 1796589484012,
       "hbFail": 1796410850648,
       "hbSeen": 1796594719059
@@ -47,9 +46,9 @@
       "total": 470531508,
       "counted": 1796553353700,
       "v": 2,
-      "statusAt": 1796624982930,
+      "statusAt": 1796625303919,
       "hbLeave": 1796553415036,
-      "offSeen": 1796624982930,
+      "offSeen": 1796625303919,
       "hbLast": 1796553353700,
       "hbFail": 1796404800780,
       "hbSeen": 1796553359436
@@ -80,7 +79,7 @@
     "499059": 999,
     "499060": 1005,
     "499061": 1005,
-    "499062": 501
+    "499062": 591
   },
   "live": "1579333754177069094"
 }
