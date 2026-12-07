@@ -11,12 +11,12 @@
       "total": 122689368,
       "counted": 1796613083683,
       "v": 2,
-      "statusAt": 1796674299841,
+      "statusAt": 1796674906783,
       "hbLeave": 1796625305872,
       "offSeen": 1796666472698,
       "hbLast": 1796666475460,
       "hbFail": 1795550432577,
-      "hbSeen": 1796673033349
+      "hbSeen": 1796674785176
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,9 +29,9 @@
       "total": 266771477,
       "counted": 1796650050437,
       "v": 2,
-      "statusAt": 1796674300054,
+      "statusAt": 1796674906991,
       "hbLeave": 1796650147154,
-      "offSeen": 1796674300054,
+      "offSeen": 1796674906991,
       "hbLast": 1796650050437,
       "hbFail": 1796410850648,
       "hbSeen": 1796650117783
@@ -39,20 +39,19 @@
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": true,
-      "where": "Skyblock / Dungeon",
-      "server": "Skyblock \u2013 Dungeons",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796644739347,
-      "lastLogout": 1796553415036,
-      "total": 470531508,
-      "counted": 1796553353700,
+      "lastLogout": 1796674906796,
+      "total": 500698957,
+      "counted": 1796644739347,
       "v": 2,
-      "statusAt": 1796674300133,
-      "hbLeave": 1796553415036,
-      "offSeen": 1796644731899,
+      "statusAt": 1796674909096,
+      "hbLeave": 1796674906796,
       "hbLast": 1796644739347,
       "hbFail": 1796404800780,
-      "hbSeen": 1796673918009
+      "hbSeen": 1796674783984
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "499073": 1008,
     "499074": 1005,
     "499075": 1008,
-    "499076": 201
+    "499076": 372
   },
   "live": "1579507516503621763"
 }
