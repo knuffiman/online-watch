@@ -11,9 +11,9 @@
       "total": 162415653,
       "counted": 1796666475460,
       "v": 2,
-      "statusAt": 1796752320645,
+      "statusAt": 1796752513016,
       "hbLeave": 1796706201745,
-      "offSeen": 1796752320645,
+      "offSeen": 1796752513016,
       "hbLast": 1796666475460,
       "hbFail": 1795550432577,
       "hbSeen": 1796706183893
@@ -29,7 +29,7 @@
       "total": 272143014,
       "counted": 1796737988283,
       "v": 2,
-      "statusAt": 1796752320710,
+      "statusAt": 1796752513076,
       "hbLeave": 1796737992620,
       "offSeen": 1796743065269,
       "hbLast": 1796743073828,
@@ -39,20 +39,19 @@
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": true,
-      "where": "Skyblock / Mining 1",
-      "server": "Skyblock \u2013 Gold Mine",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796746955499,
-      "lastLogout": 1796734635522,
-      "total": 515111196,
-      "counted": 1796733804279,
+      "lastLogout": 1796752515482,
+      "total": 520671179,
+      "counted": 1796746955499,
       "v": 2,
-      "statusAt": 1796752320958,
-      "hbLeave": 1796734635522,
-      "offSeen": 1796746947051,
+      "statusAt": 1796752517033,
+      "hbLeave": 1796752515482,
       "hbLast": 1796746955499,
       "hbFail": 1796404800780,
-      "hbSeen": 1796752251988
+      "hbSeen": 1796752476134
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "499094": 987,
     "499095": 999,
     "499096": 1002,
-    "499097": 879
+    "499097": 933
   },
   "live": "1579855120190013443"
 }
