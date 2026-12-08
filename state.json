@@ -11,9 +11,9 @@
       "total": 162415653,
       "counted": 1796666475460,
       "v": 2,
-      "statusAt": 1796743076102,
+      "statusAt": 1796743247031,
       "hbLeave": 1796706201745,
-      "offSeen": 1796743076102,
+      "offSeen": 1796743247031,
       "hbLast": 1796666475460,
       "hbFail": 1795550432577,
       "hbSeen": 1796706183893
@@ -22,19 +22,19 @@
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "Prototype / Lobby",
-      "server": "Prototype \u2013 Lobby",
+      "where": "Skyblock / Mining 1",
+      "server": "Skyblock \u2013 Gold Mine",
       "lastLogin": 1796743076167,
       "lastLogout": 1796737992620,
       "total": 272143014,
       "counted": 1796737988283,
       "v": 2,
-      "statusAt": 1796743076167,
+      "statusAt": 1796743247102,
       "hbLeave": 1796737992620,
       "offSeen": 1796743065269,
       "hbLast": 1796743073828,
       "hbFail": 1796410850648,
-      "hbSeen": 1796743073828
+      "hbSeen": 1796743153141
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
@@ -47,9 +47,9 @@
       "total": 515111196,
       "counted": 1796733804279,
       "v": 2,
-      "statusAt": 1796743076367,
+      "statusAt": 1796743247321,
       "hbLeave": 1796734635522,
-      "offSeen": 1796743076367,
+      "offSeen": 1796743247321,
       "hbLast": 1796733804279,
       "hbFail": 1796404800780,
       "hbSeen": 1796734588452
@@ -80,7 +80,7 @@
     "499092": 999,
     "499093": 996,
     "499094": 987,
-    "499095": 297
+    "499095": 345
   },
   "live": "1579855120190013443"
 }
