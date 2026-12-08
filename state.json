@@ -11,9 +11,9 @@
       "total": 166634687,
       "counted": 1796758725318,
       "v": 2,
-      "statusAt": 1796770669853,
+      "statusAt": 1796770691217,
       "hbLeave": 1796762944352,
-      "offSeen": 1796770669853,
+      "offSeen": 1796770691217,
       "hbLast": 1796758725318,
       "hbFail": 1795550432577,
       "hbSeen": 1796762930125
@@ -21,17 +21,16 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": true,
-      "where": "Skyblock / Foraging 2",
-      "server": "Skyblock \u2013 Galatea",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796763974670,
-      "lastLogout": 1796757684886,
-      "total": 286751733,
-      "counted": 1796743076167,
+      "lastLogout": 1796770693125,
+      "total": 293470188,
+      "counted": 1796763974670,
       "v": 2,
-      "statusAt": 1796770669944,
-      "hbLeave": 1796757684886,
-      "offSeen": 1796763965697,
+      "statusAt": 1796770694534,
+      "hbLeave": 1796770693125,
       "hbLast": 1796763974670,
       "hbFail": 1796410850648,
       "hbSeen": 1796770562377
@@ -47,9 +46,9 @@
       "total": 520671179,
       "counted": 1796746955499,
       "v": 2,
-      "statusAt": 1796770670224,
+      "statusAt": 1796770691708,
       "hbLeave": 1796752515482,
-      "offSeen": 1796770670224,
+      "offSeen": 1796770691708,
       "hbLast": 1796746955499,
       "hbFail": 1796404800780,
       "hbSeen": 1796752476134
@@ -80,7 +79,7 @@
     "499099": 1011,
     "499100": 1026,
     "499101": 1032,
-    "499102": 990
+    "499102": 996
   },
   "live": "1579942034989654110"
 }
