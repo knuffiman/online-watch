@@ -4,19 +4,19 @@
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
       "online": true,
-      "where": "Skyblock / Combat 1",
-      "server": "Skyblock \u2013 Spider's Den",
+      "where": "Skyblock / Rift",
+      "server": "Skyblock \u2013 The Rift",
       "lastLogin": 1796666475460,
       "lastLogout": 1796625305872,
       "total": 122689368,
       "counted": 1796613083683,
       "v": 2,
-      "statusAt": 1796690172643,
+      "statusAt": 1796690780086,
       "hbLeave": 1796625305872,
       "offSeen": 1796666472698,
       "hbLast": 1796666475460,
       "hbFail": 1795550432577,
-      "hbSeen": 1796689879426
+      "hbSeen": 1796690773074
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,9 +29,9 @@
       "total": 266771477,
       "counted": 1796650050437,
       "v": 2,
-      "statusAt": 1796690172828,
+      "statusAt": 1796690780289,
       "hbLeave": 1796650147154,
-      "offSeen": 1796690172828,
+      "offSeen": 1796690780289,
       "hbLast": 1796650050437,
       "hbFail": 1796410850648,
       "hbSeen": 1796650117783
@@ -47,9 +47,9 @@
       "total": 500698957,
       "counted": 1796644739347,
       "v": 2,
-      "statusAt": 1796690172862,
+      "statusAt": 1796690780328,
       "hbLeave": 1796674906796,
-      "offSeen": 1796690172862,
+      "offSeen": 1796690780328,
       "hbLast": 1796644739347,
       "hbFail": 1796404800780,
       "hbSeen": 1796674783984
@@ -80,7 +80,7 @@
     "499077": 1002,
     "499078": 1005,
     "499079": 1002,
-    "499080": 606
+    "499080": 774
   },
   "live": "1579594419533779068"
 }
