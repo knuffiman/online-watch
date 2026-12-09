@@ -11,9 +11,9 @@
       "total": 166634687,
       "counted": 1796758725318,
       "v": 2,
-      "statusAt": 1796848654283,
+      "statusAt": 1796849258915,
       "hbLeave": 1796762944352,
-      "offSeen": 1796848654283,
+      "offSeen": 1796849258915,
       "hbLast": 1796758725318,
       "hbFail": 1795550432577,
       "hbSeen": 1796762930125
@@ -22,19 +22,19 @@
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "Skyblock / Mining 3",
-      "server": "Skyblock \u2013 Dwarven Mines",
+      "where": "Skyblock / Dynamic",
+      "server": "Skyblock \u2013 Private Island",
       "lastLogin": 1796838887379,
       "lastLogout": 1796831420672,
       "total": 293646414,
       "counted": 1796831331108,
       "v": 2,
-      "statusAt": 1796848636155,
+      "statusAt": 1796849259013,
       "hbLeave": 1796831420672,
       "offSeen": 1796838887910,
       "hbLast": 1796838887379,
       "hbFail": 1796410850648,
-      "hbSeen": 1796848335951
+      "hbSeen": 1796848700153
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
@@ -47,9 +47,9 @@
       "total": 548449507,
       "counted": 1796826810764,
       "v": 2,
-      "statusAt": 1796848636464,
+      "statusAt": 1796849259326,
       "hbLeave": 1796846032233,
-      "offSeen": 1796848636464,
+      "offSeen": 1796849259326,
       "hbLast": 1796826810764,
       "hbFail": 1796404800780,
       "hbSeen": 1796846022053
@@ -80,12 +80,7 @@
     "499121": 1026,
     "499122": 1020,
     "499123": 1026,
-    "499124": 648
+    "499124": 822
   },
-  "live": "1580289606019194884",
-  "failsafe": {
-    "rounds": 2,
-    "since": 1796848654781,
-    "why": "mrkioko: HTTP 502; Knuffiman: HTTP 502; _gggaming: HTTP 502"
-  }
+  "live": "1580289606019194884"
 }
