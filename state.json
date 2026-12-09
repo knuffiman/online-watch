@@ -11,9 +11,9 @@
       "total": 166634687,
       "counted": 1796758725318,
       "v": 2,
-      "statusAt": 1796826711145,
+      "statusAt": 1796826798700,
       "hbLeave": 1796762944352,
-      "offSeen": 1796826711145,
+      "offSeen": 1796826798700,
       "hbLast": 1796758725318,
       "hbFail": 1795550432577,
       "hbSeen": 1796762930125
@@ -29,9 +29,9 @@
       "total": 293556850,
       "counted": 1796826268198,
       "v": 2,
-      "statusAt": 1796826711207,
+      "statusAt": 1796826798770,
       "hbLeave": 1796826354860,
-      "offSeen": 1796826711207,
+      "offSeen": 1796826798770,
       "hbLast": 1796826265802,
       "hbFail": 1796410850648,
       "hbSeen": 1796826281932
@@ -39,20 +39,19 @@
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": true,
-      "where": "Skyblock / Foraging 2",
-      "server": "Skyblock \u2013 Galatea",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1796819593943,
-      "lastLogout": 1796819109323,
-      "total": 522017228,
-      "counted": 1796818842161,
+      "lastLogout": 1796826804753,
+      "total": 529228038,
+      "counted": 1796819593943,
       "v": 2,
-      "statusAt": 1796826711273,
-      "hbLeave": 1796819109323,
-      "offSeen": 1796819589435,
+      "statusAt": 1796826807345,
+      "hbLeave": 1796826804753,
       "hbLast": 1796819593943,
       "hbFail": 1796404800780,
-      "hbSeen": 1796826575593
+      "hbSeen": 1796826790771
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "499115": 1005,
     "499116": 1002,
     "499117": 1017,
-    "499118": 546
+    "499118": 570
   },
   "live": "1580202694390325403"
 }
