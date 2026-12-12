@@ -11,9 +11,9 @@
       "total": 177113095,
       "counted": 1797053748747,
       "v": 2,
-      "statusAt": 1797057647568,
+      "statusAt": 1797057733123,
       "hbLeave": 1797056947313,
-      "offSeen": 1797057647568,
+      "offSeen": 1797057733123,
       "hbLast": 1797053748747,
       "hbFail": 1795550432577,
       "hbSeen": 1797054794730
@@ -21,20 +21,20 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1797016599441,
+      "online": true,
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
+      "lastLogin": 1797057733171,
       "lastLogout": 1797021981891,
       "total": 322451429,
       "counted": 1797016599441,
       "v": 2,
-      "statusAt": 1797057647624,
+      "statusAt": 1797057733171,
       "hbLeave": 1797021981891,
-      "offSeen": 1797057647624,
-      "hbLast": 1797016599441,
+      "offSeen": 1797057722783,
+      "hbLast": 1797057729678,
       "hbFail": 1796410850648,
-      "hbSeen": 1797021978217
+      "hbSeen": 1797057729678
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
@@ -47,7 +47,7 @@
       "total": 646867171,
       "counted": 1796967466728,
       "v": 2,
-      "statusAt": 1797057647668,
+      "statusAt": 1797057733357,
       "hbLeave": 1797020901028,
       "offSeen": 1797054642305,
       "hbLast": 1797054643878,
@@ -80,7 +80,7 @@
     "499179": 1005,
     "499180": 1020,
     "499181": 1017,
-    "499182": 690
+    "499182": 714
   },
   "live": "1581158534924599343"
 }
