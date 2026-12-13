@@ -4,19 +4,19 @@
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
       "online": true,
-      "where": "Prototype / Lobby",
-      "server": "Prototype \u2013 Lobby",
+      "where": "Skyblock / Rift",
+      "server": "Skyblock \u2013 The Rift",
       "lastLogin": 1797149123343,
       "lastLogout": 1797056947313,
       "total": 177113095,
       "counted": 1797053748747,
       "v": 2,
-      "statusAt": 1797149256176,
+      "statusAt": 1797149610359,
       "hbLeave": 1797056947313,
       "offSeen": 1797149119942,
       "hbLast": 1797149123343,
       "hbFail": 1795550432577,
-      "hbSeen": 1797149242433
+      "hbSeen": 1797149596071
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,8 +29,9 @@
       "total": 323899420,
       "counted": 1797148807299,
       "v": 2,
-      "statusAt": 1797149259391,
+      "statusAt": 1797149610653,
       "hbLeave": 1797149256959,
+      "offSeen": 1797149610653,
       "hbLast": 1797148806168,
       "hbFail": 1796410850648,
       "hbSeen": 1797148823352
@@ -39,19 +40,19 @@
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "where": "Skyblock / Foraging 3",
+      "server": "Skyblock \u2013 Foraging 3",
       "lastLogin": 1797146616473,
       "lastLogout": 1797104896687,
       "total": 696446741,
       "counted": 1797087479988,
       "v": 2,
-      "statusAt": 1797149256511,
+      "statusAt": 1797149610737,
       "hbLeave": 1797104896687,
       "offSeen": 1797146616410,
       "hbLast": 1797146616473,
       "hbFail": 1796404800780,
-      "hbSeen": 1797149234266
+      "hbSeen": 1797149592776
     }
   },
   "req": {
@@ -79,7 +80,7 @@
     "499205": 1020,
     "499206": 1011,
     "499207": 1023,
-    "499208": 132
+    "499208": 234
   },
   "live": "1581506109804650568"
 }
