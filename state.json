@@ -11,9 +11,9 @@
       "total": 182945790,
       "counted": 1797169904518,
       "v": 2,
-      "statusAt": 1797196001912,
+      "statusAt": 1797196328659,
       "hbLeave": 1797170444294,
-      "offSeen": 1797196001912,
+      "offSeen": 1797196328659,
       "hbLast": 1797169903396,
       "hbFail": 1795550432577,
       "hbSeen": 1797170071784
@@ -21,20 +21,19 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": true,
-      "where": "Skyblock / Foraging 2",
-      "server": "Skyblock \u2013 Galatea",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1797190148383,
-      "lastLogout": 1797190081209,
-      "total": 328940184,
-      "counted": 1797189839045,
+      "lastLogout": 1797196334575,
+      "total": 335126376,
+      "counted": 1797190148383,
       "v": 2,
-      "statusAt": 1797196001980,
-      "hbLeave": 1797190081209,
-      "offSeen": 1797190149000,
+      "statusAt": 1797196345024,
+      "hbLeave": 1797196334575,
       "hbLast": 1797190148383,
       "hbFail": 1796410850648,
-      "hbSeen": 1797195794137
+      "hbSeen": 1797196035744
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
@@ -47,9 +46,9 @@
       "total": 743103359,
       "counted": 1797146616473,
       "v": 2,
-      "statusAt": 1797196002218,
+      "statusAt": 1797196329013,
       "hbLeave": 1797193273091,
-      "offSeen": 1797196002218,
+      "offSeen": 1797196329013,
       "hbLast": 1797146616473,
       "hbFail": 1796404800780,
       "hbSeen": 1797193207528
@@ -80,7 +79,12 @@
     "499218": 1008,
     "499219": 1002,
     "499220": 1020,
-    "499221": 117
+    "499221": 213
   },
-  "live": "1581766778164355226"
+  "live": "1581766778164355226",
+  "failsafe": {
+    "rounds": 1,
+    "since": 1797196339430,
+    "why": "mrkioko: HTTP 502; Knuffiman: HTTP 502; _gggaming: HTTP 502"
+  }
 }
