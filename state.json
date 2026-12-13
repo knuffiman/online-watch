@@ -11,9 +11,9 @@
       "total": 182945790,
       "counted": 1797169904518,
       "v": 2,
-      "statusAt": 1797192204403,
+      "statusAt": 1797192804892,
       "hbLeave": 1797170444294,
-      "offSeen": 1797192204403,
+      "offSeen": 1797192804892,
       "hbLast": 1797169903396,
       "hbFail": 1795550432577,
       "hbSeen": 1797170071784
@@ -29,30 +29,30 @@
       "total": 328940184,
       "counted": 1797189839045,
       "v": 2,
-      "statusAt": 1797192204466,
+      "statusAt": 1797192804939,
       "hbLeave": 1797190081209,
       "offSeen": 1797190149000,
       "hbLast": 1797190148383,
       "hbFail": 1796410850648,
-      "hbSeen": 1797192103158
+      "hbSeen": 1797192404189
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Mining 2",
-      "server": "Skyblock \u2013 Deep Caverns",
+      "where": "Skyblock / Foraging 3",
+      "server": "Skyblock \u2013 Foraging 3",
       "lastLogin": 1797146616473,
       "lastLogout": 1797104896687,
       "total": 696446741,
       "counted": 1797087479988,
       "v": 2,
-      "statusAt": 1797192204719,
+      "statusAt": 1797192805159,
       "hbLeave": 1797104896687,
       "offSeen": 1797146616410,
       "hbLast": 1797146616473,
       "hbFail": 1796404800780,
-      "hbSeen": 1797191974668
+      "hbSeen": 1797192737665
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "499217": 1005,
     "499218": 1008,
     "499219": 1002,
-    "499220": 57
+    "499220": 225
   },
   "live": "1581679877835202644"
 }
