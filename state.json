@@ -3,20 +3,24 @@
     "mrkioko": {
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1797149123343,
+      "online": true,
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
+      "lastLogin": 1797169904518,
       "lastLogout": 1797154416262,
       "total": 182406014,
       "counted": 1797149123343,
       "v": 2,
-      "statusAt": 1797169715114,
+      "statusAt": 1797169904518,
       "hbLeave": 1797154416262,
-      "offSeen": 1797169715114,
+      "offSeen": 1797169893961,
       "hbLast": 1797149123343,
       "hbFail": 1795550432577,
-      "hbSeen": 1797154403730
+      "hbSeen": 1797154403730,
+      "hbWait": {
+        "since": 1797169904518,
+        "login": 1797169904518
+      }
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,9 +33,9 @@
       "total": 323988982,
       "counted": 1797164684370,
       "v": 2,
-      "statusAt": 1797169715173,
+      "statusAt": 1797169904803,
       "hbLeave": 1797164740207,
-      "offSeen": 1797169715173,
+      "offSeen": 1797169904803,
       "hbLast": 1797164683042,
       "hbFail": 1796410850648,
       "hbSeen": 1797164707692
@@ -40,19 +44,19 @@
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "where": "Skyblock / Combat 3",
+      "server": "Skyblock \u2013 The End",
       "lastLogin": 1797146616473,
       "lastLogout": 1797104896687,
       "total": 696446741,
       "counted": 1797087479988,
       "v": 2,
-      "statusAt": 1797169715236,
+      "statusAt": 1797169904859,
       "hbLeave": 1797104896687,
       "offSeen": 1797146616410,
       "hbLast": 1797146616473,
       "hbFail": 1796404800780,
-      "hbSeen": 1797169504620
+      "hbSeen": 1797169823669
     }
   },
   "req": {
@@ -80,7 +84,7 @@
     "499210": 1029,
     "499211": 1032,
     "499212": 1029,
-    "499213": 834
+    "499213": 888
   },
   "live": "1581592992249286699"
 }
