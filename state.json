@@ -11,9 +11,9 @@
       "total": 185842084,
       "counted": 1797237767628,
       "v": 2,
-      "statusAt": 1797518274672,
+      "statusAt": 1797518863615,
       "hbLeave": 1797240663922,
-      "offSeen": 1797518274672,
+      "offSeen": 1797518863615,
       "hbLast": 1797237767628,
       "hbFail": 1795550432577,
       "hbSeen": 1797238941440
@@ -21,17 +21,16 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1797510226071,
-      "lastLogout": 1797502841619,
-      "total": 336521390,
-      "counted": 1797502775874,
+      "lastLogout": 1797518855022,
+      "total": 345150341,
+      "counted": 1797510226071,
       "v": 2,
-      "statusAt": 1797518274764,
-      "hbLeave": 1797502841619,
-      "offSeen": 1797510232965,
+      "statusAt": 1797518871339,
+      "hbLeave": 1797518855022,
       "hbLast": 1797510226071,
       "hbFail": 1796410850648,
       "hbSeen": 1797512348492
@@ -40,19 +39,19 @@
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "where": "Skyblock / Mining 3",
+      "server": "Skyblock \u2013 Dwarven Mines",
       "lastLogin": 1797486131278,
       "lastLogout": 1797455034472,
       "total": 864884985,
       "counted": 1797442456673,
       "v": 2,
-      "statusAt": 1797518275052,
+      "statusAt": 1797518863981,
       "hbLeave": 1797455034472,
       "offSeen": 1797486120504,
       "hbLast": 1797486130167,
       "hbFail": 1796404800780,
-      "hbSeen": 1797502885283
+      "hbSeen": 1797518739474
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "499307": 1029,
     "499308": 1029,
     "499309": 1029,
-    "499310": 654
+    "499310": 822
   },
   "live": "1583070231432138896"
 }
