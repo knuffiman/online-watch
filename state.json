@@ -3,19 +3,19 @@
     "mrkioko": {
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
-      "online": false,
-      "where": null,
+      "online": true,
+      "where": "",
       "server": null,
-      "lastLogin": 1797600669143,
+      "lastLogin": 1797608788374,
       "lastLogout": 1797608780869,
       "total": 193953810,
       "counted": 1797600669143,
       "v": 2,
-      "statusAt": 1797608782153,
+      "statusAt": 1797608788954,
       "hbLeave": 1797608780869,
-      "hbLast": 1797600669143,
+      "hbLast": 1797608788374,
       "hbFail": 1795550432577,
-      "hbSeen": 1797608360621
+      "hbSeen": 1797608788374
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
