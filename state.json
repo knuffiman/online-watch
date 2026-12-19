@@ -11,9 +11,9 @@
       "total": 197050884,
       "counted": 1797703053078,
       "v": 2,
-      "statusAt": 1797711580493,
+      "statusAt": 1797712168541,
       "hbLeave": 1797706128876,
-      "offSeen": 1797711580493,
+      "offSeen": 1797712168541,
       "hbLast": 1797703053008,
       "hbFail": 1795550432577,
       "hbSeen": 1797706121657
@@ -29,8 +29,9 @@
       "total": 360327682,
       "counted": 1797711488245,
       "v": 2,
-      "statusAt": 1797711582609,
+      "statusAt": 1797712168645,
       "hbLeave": 1797711581008,
+      "offSeen": 1797712168645,
       "hbLast": 1797711488245,
       "hbFail": 1796410850648,
       "hbSeen": 1797711546997
@@ -39,19 +40,19 @@
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Mineshaft",
-      "server": "Skyblock \u2013 Glacite Mineshaft",
+      "where": "Skyblock / Mining 3",
+      "server": "Skyblock \u2013 Dwarven Mines",
       "lastLogin": 1797661244475,
       "lastLogout": 1797624733409,
       "total": 963003407,
       "counted": 1797614543689,
       "v": 2,
-      "statusAt": 1797711580921,
+      "statusAt": 1797712168751,
       "hbLeave": 1797624733409,
       "offSeen": 1797661238824,
       "hbLast": 1797661244475,
       "hbFail": 1796404800780,
-      "hbSeen": 1797711525746
+      "hbSeen": 1797712122942
     }
   },
   "req": {
@@ -79,7 +80,7 @@
     "499361": 1008,
     "499362": 1011,
     "499363": 1011,
-    "499364": 330
+    "499364": 495
   },
   "live": "1583939352835391681"
 }
