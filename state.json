@@ -11,9 +11,9 @@
       "total": 197050884,
       "counted": 1797703053078,
       "v": 2,
-      "statusAt": 1797711481389,
+      "statusAt": 1797711567865,
       "hbLeave": 1797706128876,
-      "offSeen": 1797711481389,
+      "offSeen": 1797711567865,
       "hbLast": 1797703053008,
       "hbFail": 1795550432577,
       "hbSeen": 1797706121657
@@ -22,37 +22,37 @@
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "",
-      "server": null,
+      "where": "Skyblock / Rift",
+      "server": "Skyblock \u2013 The Rift",
       "lastLogin": 1797711488245,
       "lastLogout": 1797703802062,
       "total": 360234919,
       "counted": 1797703739324,
       "v": 2,
-      "statusAt": 1797711490157,
+      "statusAt": 1797711567962,
       "hbLeave": 1797703802062,
       "offSeen": 1797711481488,
       "hbLast": 1797711488245,
       "hbFail": 1796410850648,
-      "hbSeen": 1797711488245
+      "hbSeen": 1797711546997
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Mining 3",
-      "server": "Skyblock \u2013 Dwarven Mines",
+      "where": "Skyblock / Mineshaft",
+      "server": "Skyblock \u2013 Glacite Mineshaft",
       "lastLogin": 1797661244475,
       "lastLogout": 1797624733409,
       "total": 963003407,
       "counted": 1797614543689,
       "v": 2,
-      "statusAt": 1797711481593,
+      "statusAt": 1797711568287,
       "hbLeave": 1797624733409,
       "offSeen": 1797661238824,
       "hbLast": 1797661244475,
       "hbFail": 1796404800780,
-      "hbSeen": 1797711339765
+      "hbSeen": 1797711525746
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "499361": 1008,
     "499362": 1011,
     "499363": 1011,
-    "499364": 303
+    "499364": 327
   },
   "live": "1583939352835391681"
 }
