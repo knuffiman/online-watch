@@ -11,9 +11,9 @@
       "total": 193975086,
       "counted": 1797608788374,
       "v": 2,
-      "statusAt": 1797668772200,
+      "statusAt": 1797669043699,
       "hbLeave": 1797608809650,
-      "offSeen": 1797668772200,
+      "offSeen": 1797669043699,
       "hbLast": 1797608788374,
       "hbFail": 1795550432577,
       "hbSeen": 1797608795667
@@ -21,38 +21,37 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": true,
-      "where": "Skyblock / Rift",
-      "server": "Skyblock \u2013 The Rift",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1797668721331,
-      "lastLogout": 1797661108496,
-      "total": 351904354,
-      "counted": 1797660917586,
+      "lastLogout": 1797669049790,
+      "total": 352232813,
+      "counted": 1797668721331,
       "v": 2,
-      "statusAt": 1797668772231,
-      "hbLeave": 1797661108496,
-      "offSeen": 1797668717265,
+      "statusAt": 1797669052445,
+      "hbLeave": 1797669049790,
       "hbLast": 1797668721331,
       "hbFail": 1796410850648,
-      "hbSeen": 1797668743006
+      "hbSeen": 1797668772380
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "where": "Skyblock / Hub",
+      "server": "Skyblock \u2013 Hub",
       "lastLogin": 1797661244475,
       "lastLogout": 1797624733409,
       "total": 963003407,
       "counted": 1797614543689,
       "v": 2,
-      "statusAt": 1797668772384,
+      "statusAt": 1797669043924,
       "hbLeave": 1797624733409,
       "offSeen": 1797661238824,
       "hbLast": 1797661244475,
       "hbFail": 1796404800780,
-      "hbSeen": 1797667067218
+      "hbSeen": 1797668857140
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "499349": 1017,
     "499350": 1011,
     "499351": 1011,
-    "499352": 441
+    "499352": 516
   },
   "live": "1583678571908571169"
 }
