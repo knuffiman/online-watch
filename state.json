@@ -11,9 +11,9 @@
       "total": 193975086,
       "counted": 1797608788374,
       "v": 2,
-      "statusAt": 1797684682084,
+      "statusAt": 1797684942547,
       "hbLeave": 1797608809650,
-      "offSeen": 1797684682084,
+      "offSeen": 1797684942547,
       "hbLast": 1797608788374,
       "hbFail": 1795550432577,
       "hbSeen": 1797608795667
@@ -21,38 +21,38 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": false,
-      "where": null,
+      "online": true,
+      "where": "",
       "server": null,
-      "lastLogin": 1797679935083,
+      "lastLogin": 1797684947424,
       "lastLogout": 1797679997661,
       "total": 352295391,
       "counted": 1797679935083,
       "v": 2,
-      "statusAt": 1797684682146,
+      "statusAt": 1797684948880,
       "hbLeave": 1797679997661,
-      "offSeen": 1797684682146,
-      "hbLast": 1797679935083,
+      "offSeen": 1797684942605,
+      "hbLast": 1797684947424,
       "hbFail": 1796410850648,
-      "hbSeen": 1797679969006
+      "hbSeen": 1797684947424
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Mineshaft",
-      "server": "Skyblock \u2013 Glacite Mineshaft",
+      "where": "Skyblock / Dynamic",
+      "server": "Skyblock \u2013 Private Island",
       "lastLogin": 1797661244475,
       "lastLogout": 1797624733409,
       "total": 963003407,
       "counted": 1797614543689,
       "v": 2,
-      "statusAt": 1797684682217,
+      "statusAt": 1797684942653,
       "hbLeave": 1797624733409,
       "offSeen": 1797661238824,
       "hbLast": 1797661244475,
       "hbFail": 1796404800780,
-      "hbSeen": 1797684329883
+      "hbSeen": 1797684940203
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "499353": 1008,
     "499354": 1008,
     "499355": 1005,
-    "499356": 867
+    "499356": 939
   },
   "live": "1583765477593845883"
 }
