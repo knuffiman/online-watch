@@ -11,9 +11,9 @@
       "total": 193975086,
       "counted": 1797608788374,
       "v": 2,
-      "statusAt": 1797695686689,
+      "statusAt": 1797696288302,
       "hbLeave": 1797608809650,
-      "offSeen": 1797695686689,
+      "offSeen": 1797696288302,
       "hbLast": 1797608788374,
       "hbFail": 1795550432577,
       "hbSeen": 1797608795667
@@ -22,41 +22,40 @@
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "Skyblock / Dungeon Hub",
-      "server": "Skyblock \u2013 Dungeon Hub",
+      "where": "Skyblock / Hub",
+      "server": "Skyblock \u2013 Hub",
       "lastLogin": 1797695245823,
       "lastLogout": 1797695176680,
       "total": 352536788,
       "counted": 1797695114818,
       "v": 2,
-      "statusAt": 1797695686733,
+      "statusAt": 1797696288365,
       "hbLeave": 1797695176680,
       "offSeen": 1797695258047,
       "hbLast": 1797695245823,
       "hbFail": 1796410850648,
-      "hbSeen": 1797695449080
+      "hbSeen": 1797696258888
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Mineshaft",
-      "server": "Skyblock \u2013 Glacite Mineshaft",
+      "where": "Skyblock / Mining 3",
+      "server": "Skyblock \u2013 Dwarven Mines",
       "lastLogin": 1797661244475,
       "lastLogout": 1797624733409,
       "total": 963003407,
       "counted": 1797614543689,
       "v": 2,
-      "statusAt": 1797695686931,
+      "statusAt": 1797696288524,
       "hbLeave": 1797624733409,
       "offSeen": 1797661238824,
       "hbLast": 1797661244475,
       "hbFail": 1796404800780,
-      "hbSeen": 1797695629482
+      "hbSeen": 1797696145733
     }
   },
   "req": {
-    "499335": 1008,
     "499336": 1011,
     "499337": 1014,
     "499338": 1020,
@@ -80,7 +79,8 @@
     "499356": 1011,
     "499357": 1008,
     "499358": 999,
-    "499359": 924
+    "499359": 1010,
+    "499360": 82
   },
   "live": "1583852436190404748"
 }
