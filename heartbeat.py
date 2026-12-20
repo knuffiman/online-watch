@@ -227,11 +227,24 @@ def upload(jars, players):
     msg_id = ids().get("mods")
     boundary = uuidlib.uuid4().hex
     files, attachments = [], []
+    missing = [j for j in jars if not Path(j).is_file()]
+    for j in missing:  # e.g. a build that failed: that version keeps its jar from the last build
+        print(f"not built, the mod message keeps the old jar: {j}")
+    jars = [j for j in jars if Path(j).is_file()]
     for i, jar in enumerate(jars):
         stem = Path(jar).stem  # onlinewatch-1.1.0+mc26.1.2
         mc = stem.split("+mc")[-1] if "+mc" in stem else "26.2"
         files.append((f"onlinewatch-mc{mc}.jar", Path(jar).read_bytes()))
         attachments.append({"id": i, "filename": f"onlinewatch-mc{mc}.jar"})
+    built = {a["filename"] for a in attachments}
+    kept = []
+    try:  # the jars already in the message that this build did not make stay there
+        for a in (request(f"{hook()}/messages/{msg_id}") or {}).get("attachments", []):
+            if a.get("filename") not in built and a.get("filename", "").startswith("onlinewatch-mc"):
+                attachments.append({"id": a["id"], "filename": a["filename"]})
+                kept.append(a["filename"])
+    except urllib.error.HTTPError:
+        pass
     versions = ", ".join(a["filename"].removeprefix("onlinewatch-mc").removesuffix(".jar") for a in attachments)
     now = int(time.time())
     vlist = [a["filename"].removeprefix("onlinewatch-mc").removesuffix(".jar") for a in attachments]
@@ -254,7 +267,7 @@ def upload(jars, players):
                  "Content-Type: application/java-archive\r\n\r\n").encode() + blob + b"\r\n"
     data += f"--{boundary}--\r\n".encode()
     request(f"{hook()}/messages/{msg_id}", data, "PATCH", {"Content-Type": f"multipart/form-data; boundary={boundary}"})
-    print(f"mod message updated: {versions}")
+    print(f"mod message updated: {versions}" + (f" (kept from before: {', '.join(kept)})" if kept else ""))
 
 
 def names(arg=None):

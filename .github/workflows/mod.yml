@@ -53,6 +53,8 @@ jobs:
           done
           ls build/libs
       - name: Build Fabric 1.8.9 (Ornithe, as in OneClient)
+        # Ornithe's maven is sometimes down: then the mod message keeps the last 1.8.9 jar
+        continue-on-error: true
         working-directory: mod-1.8.9
         run: |
           ./gradlew build --no-daemon -q
