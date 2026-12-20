@@ -47,7 +47,7 @@ jobs:
         working-directory: mod
         run: |
           # Minecraft version and the Fabric API for it
-          for v in "26.4.1 0.170.0+26.4.1" "26.2 0.161.0+26.2" "26.1.2 0.155.3+26.1.2"; do
+          for v in "26.4.1 0.170.0+26.4.1" "26.3 0.170.0+26.3" "26.2 0.161.0+26.2" "26.1.2 0.155.3+26.1.2"; do
             set -- $v
             ./gradlew build --no-daemon -q -Pminecraft_version=$1 -Pfabric_api_version=$2
           done
@@ -67,6 +67,7 @@ jobs:
         run: |
           python3 heartbeat.py upload \
             mod/build/libs/onlinewatch-*+mc26.4.1.jar \
+            mod/build/libs/onlinewatch-*+mc26.3.jar \
             mod/build/libs/onlinewatch-*+mc26.2.jar \
             mod/build/libs/onlinewatch-*+mc26.1.2.jar \
             mod-1.8.9/build/libs/onlinewatch-*+mc1.8.9.jar
