@@ -11,9 +11,9 @@
       "total": 197050884,
       "counted": 1797703053078,
       "v": 2,
-      "statusAt": 1797757852513,
+      "statusAt": 1797758237540,
       "hbLeave": 1797706128876,
-      "offSeen": 1797757852513,
+      "offSeen": 1797758237540,
       "hbLast": 1797703053008,
       "hbFail": 1795550432577,
       "hbSeen": 1797706121657
@@ -21,38 +21,42 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1797750636888,
+      "online": true,
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
+      "lastLogin": 1797758237607,
       "lastLogout": 1797750715494,
       "total": 363862183,
       "counted": 1797750636888,
       "v": 2,
-      "statusAt": 1797757852582,
+      "statusAt": 1797758237607,
       "hbLeave": 1797750715494,
-      "offSeen": 1797757852582,
+      "offSeen": 1797758226551,
       "hbLast": 1797750636888,
       "hbFail": 1796410850648,
-      "hbSeen": 1797750689457
+      "hbSeen": 1797750689457,
+      "hbWait": {
+        "since": 1797758237607,
+        "login": 1797758237607
+      }
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Foraging 3",
-      "server": "Skyblock \u2013 Foraging 3",
+      "where": "Skyblock / Crimson Isle",
+      "server": "Skyblock \u2013 Crimson Isle",
       "lastLogin": 1797750750955,
       "lastLogout": 1797716304767,
       "total": 1018063699,
       "counted": 1797661244475,
       "v": 2,
-      "statusAt": 1797757852646,
+      "statusAt": 1797758237996,
       "hbLeave": 1797716304767,
       "offSeen": 1797750739943,
       "hbLast": 1797750747006,
       "hbFail": 1796404800780,
-      "hbSeen": 1797757846988
+      "hbSeen": 1797758116016
     }
   },
   "req": {
@@ -80,7 +84,7 @@
     "499374": 1014,
     "499375": 1008,
     "499376": 1008,
-    "499377": 183
+    "499377": 291
   },
   "live": "1584113232648474658"
 }
