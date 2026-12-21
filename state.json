@@ -11,7 +11,7 @@
       "total": 197050884,
       "counted": 1797703053078,
       "v": 2,
-      "statusAt": 1797887650620,
+      "statusAt": 1797887833430,
       "hbLeave": 1797706128876,
       "offSeen": 1797879202659,
       "hbLast": 1797879204594,
@@ -29,9 +29,9 @@
       "total": 367247677,
       "counted": 1797883069888,
       "v": 2,
-      "statusAt": 1797887651010,
+      "statusAt": 1797887833791,
       "hbLeave": 1797883155865,
-      "offSeen": 1797887651010,
+      "offSeen": 1797887833791,
       "hbLast": 1797883067111,
       "hbFail": 1796410850648,
       "hbSeen": 1797883087120
@@ -39,20 +39,19 @@
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": true,
-      "where": "Skyblock / Garden",
-      "server": "Skyblock \u2013 Garden",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1797848269110,
-      "lastLogout": 1797848129495,
-      "total": 1048871603,
-      "counted": 1797842558484,
+      "lastLogout": 1797887839739,
+      "total": 1088442232,
+      "counted": 1797848269110,
       "v": 2,
-      "statusAt": 1797887651109,
-      "hbLeave": 1797848129495,
-      "offSeen": 1797848258049,
+      "statusAt": 1797887841942,
+      "hbLeave": 1797887839739,
       "hbLast": 1797848266427,
       "hbFail": 1796404800780,
-      "hbSeen": 1797886972748
+      "hbSeen": 1797887817522
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "499410": 996,
     "499411": 1001,
     "499412": 1000,
-    "499413": 240
+    "499413": 291
   },
   "live": "1584634712994095130"
 }
