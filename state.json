@@ -4,23 +4,19 @@
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
       "online": true,
-      "where": "Prototype / Lobby",
-      "server": "Prototype \u2013 Lobby",
+      "where": "Prototype / Ravengard Hub",
+      "server": "Prototype \u2013 Ravengard Hub \u2013 Ravenport",
       "lastLogin": 1797983081830,
       "lastLogout": 1797983039040,
       "total": 209065294,
       "counted": 1797982798810,
       "v": 2,
-      "statusAt": 1797983081830,
+      "statusAt": 1797983385791,
       "hbLeave": 1797983039040,
       "offSeen": 1797983071432,
       "hbLast": 1797982798810,
-      "hbFail": 1795550432577,
-      "hbSeen": 1797983002248,
-      "hbWait": {
-        "since": 1797983081830,
-        "login": 1797983081830
-      }
+      "hbFail": 1797983081830,
+      "hbSeen": 1797983002248
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -33,9 +29,9 @@
       "total": 367247677,
       "counted": 1797883069888,
       "v": 2,
-      "statusAt": 1797983082169,
+      "statusAt": 1797983385848,
       "hbLeave": 1797883155865,
-      "offSeen": 1797983082169,
+      "offSeen": 1797983385848,
       "hbLast": 1797883067111,
       "hbFail": 1796410850648,
       "hbSeen": 1797883087120
@@ -51,9 +47,9 @@
       "total": 1115927865,
       "counted": 1797924584181,
       "v": 2,
-      "statusAt": 1797983082227,
+      "statusAt": 1797983385922,
       "hbLeave": 1797952069814,
-      "offSeen": 1797983082227,
+      "offSeen": 1797983385922,
       "hbLast": 1797924584181,
       "hbFail": 1796404800780,
       "hbSeen": 1797952041687
@@ -84,7 +80,7 @@
     "499436": 1024,
     "499437": 1026,
     "499438": 1008,
-    "499439": 762
+    "499439": 849
   },
-  "live": "1585069305165389878"
+  "live": "1585080914726101129"
 }
