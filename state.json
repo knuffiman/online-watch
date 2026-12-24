@@ -11,9 +11,9 @@
       "total": 213490942,
       "counted": 1797984161253,
       "v": 2,
-      "statusAt": 1798125307262,
+      "statusAt": 1798125329542,
       "hbLeave": 1797987605924,
-      "offSeen": 1798125307262,
+      "offSeen": 1798125329542,
       "hbLast": 1797984161253,
       "hbFail": 1797983081830,
       "hbSeen": 1797986348884
@@ -21,19 +21,17 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": true,
-      "where": "Skyblock / Winter",
-      "server": "Skyblock \u2013 Jerry's Workshop",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1798123075018,
-      "lastLogout": 1798123002972,
-      "total": 384563625,
-      "counted": 1798117663648,
+      "lastLogout": 1798125307423,
+      "total": 386796030,
+      "counted": 1798123075018,
       "v": 2,
-      "statusAt": 1798125307423,
+      "statusAt": 1798125329642,
       "hbLeave": 1798123002972,
-      "miss": 1,
-      "offAt": 1798125307423,
-      "offSeen": 1798125307423,
+      "offSeen": 1798125329642,
       "hbLast": 1798123075018,
       "hbFail": 1796410850648,
       "hbSeen": 1798125037195
@@ -49,9 +47,9 @@
       "total": 1156954726,
       "counted": 1798015668708,
       "v": 2,
-      "statusAt": 1798125307705,
+      "statusAt": 1798125329924,
       "hbLeave": 1798056695569,
-      "offSeen": 1798125307705,
+      "offSeen": 1798125329924,
       "hbLast": 1798015668708,
       "hbFail": 1796404800780,
       "hbSeen": 1798049708489
@@ -82,7 +80,7 @@
     "499476": 1014,
     "499477": 1029,
     "499478": 1023,
-    "499479": 261
+    "499479": 267
   },
   "live": "1585590878271971334"
 }
