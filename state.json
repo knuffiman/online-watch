@@ -11,9 +11,9 @@
       "total": 213490942,
       "counted": 1797984161253,
       "v": 2,
-      "statusAt": 1798217414221,
+      "statusAt": 1798217968868,
       "hbLeave": 1797987605924,
-      "offSeen": 1798217414221,
+      "offSeen": 1798217968868,
       "hbLast": 1797984161253,
       "hbFail": 1797983081830,
       "hbSeen": 1797986348884
@@ -29,9 +29,9 @@
       "total": 387677587,
       "counted": 1798148781184,
       "v": 2,
-      "statusAt": 1798217414271,
+      "statusAt": 1798217968933,
       "hbLeave": 1798149662741,
-      "offSeen": 1798217414271,
+      "offSeen": 1798217968933,
       "hbLast": 1798148781184,
       "hbFail": 1796410850648,
       "hbSeen": 1798149594495
@@ -39,20 +39,19 @@
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1798217225912,
-      "lastLogout": 1798216650465,
-      "total": 1187618306,
-      "counted": 1798216643051,
+      "lastLogout": 1798217976407,
+      "total": 1188368801,
+      "counted": 1798217225912,
       "v": 2,
-      "statusAt": 1798217414323,
-      "hbLeave": 1798214652304,
-      "offSeen": 1798217221919,
+      "statusAt": 1798217977217,
+      "hbLeave": 1798217976407,
       "hbLast": 1798217225912,
       "hbFail": 1796404800780,
-      "hbSeen": 1798217246241
+      "hbSeen": 1798217739191
     }
   },
   "req": {
@@ -80,7 +79,7 @@
     "499501": 996,
     "499502": 999,
     "499503": 1011,
-    "499504": 852
+    "499504": 1008
   },
   "live": "1586025400511758541"
 }
