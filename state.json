@@ -11,9 +11,9 @@
       "total": 213490942,
       "counted": 1797984161253,
       "v": 2,
-      "statusAt": 1798380139510,
+      "statusAt": 1798380260095,
       "hbLeave": 1797987605924,
-      "offSeen": 1798380139510,
+      "offSeen": 1798380260095,
       "hbLast": 1797984161253,
       "hbFail": 1797983081830,
       "hbSeen": 1797986348884
@@ -22,37 +22,41 @@
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "Skyblock / Dungeon Hub",
-      "server": "Skyblock \u2013 Dungeon Hub",
+      "where": "Skyblock / Hub",
+      "server": "Skyblock \u2013 Hub",
       "lastLogin": 1798379140900,
       "lastLogout": 1798379081569,
       "total": 394139907,
       "counted": 1798377575723,
       "v": 2,
-      "statusAt": 1798380139550,
+      "statusAt": 1798380260136,
       "hbLeave": 1798379081569,
       "offSeen": 1798379140300,
       "hbLast": 1798379140900,
       "hbFail": 1796410850648,
-      "hbSeen": 1798380005508
+      "hbSeen": 1798380240407
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1798377257957,
+      "online": true,
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
+      "lastLogin": 1798380260324,
       "lastLogout": 1798377339559,
       "total": 1239620185,
       "counted": 1798377257957,
       "v": 2,
-      "statusAt": 1798380139744,
+      "statusAt": 1798380260324,
       "hbLeave": 1798377339559,
-      "offSeen": 1798380139744,
+      "offSeen": 1798380249138,
       "hbLast": 1798377257957,
       "hbFail": 1796404800780,
-      "hbSeen": 1798377313339
+      "hbSeen": 1798377313339,
+      "hbWait": {
+        "since": 1798380260324,
+        "login": 1798380260324
+      }
     }
   },
   "req": {
@@ -80,7 +84,7 @@
     "499547": 1035,
     "499548": 1011,
     "499549": 1008,
-    "499550": 39
+    "499550": 72
   },
   "live": "1586720753821294706"
 }
