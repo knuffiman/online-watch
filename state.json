@@ -11,9 +11,9 @@
       "total": 227559704,
       "counted": 1798401967102,
       "v": 2,
-      "statusAt": 1798409290281,
+      "statusAt": 1798409903297,
       "hbLeave": 1798402119211,
-      "offSeen": 1798409290281,
+      "offSeen": 1798409903297,
       "hbLast": 1798401967102,
       "hbFail": 1797983081830,
       "hbSeen": 1798402087135
@@ -22,37 +22,37 @@
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "Skyblock / Dungeon Hub",
-      "server": "Skyblock \u2013 Dungeon Hub",
+      "where": "Skyblock / Dynamic",
+      "server": "Skyblock \u2013 Private Island",
       "lastLogin": 1798397191593,
       "lastLogout": 1798397179138,
       "total": 411075719,
       "counted": 1798397176051,
       "v": 2,
-      "statusAt": 1798409290325,
+      "statusAt": 1798409903359,
       "hbLeave": 1798397179138,
       "offSeen": 1798397187318,
       "hbLast": 1798397191593,
       "hbFail": 1796410850648,
-      "hbSeen": 1798407231420
+      "hbSeen": 1798409367731
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Prototype / Lobby",
-      "server": "Prototype \u2013 Lobby",
+      "where": "Skyblock / Dynamic",
+      "server": "Skyblock \u2013 Private Island",
       "lastLogin": 1798409260330,
       "lastLogout": 1798409138066,
       "total": 1253437156,
       "counted": 1798407267692,
       "v": 2,
-      "statusAt": 1798409290508,
+      "statusAt": 1798409903543,
       "hbLeave": 1798409138066,
       "offSeen": 1798409259212,
       "hbLast": 1798409260330,
       "hbFail": 1798392081887,
-      "hbSeen": 1798409278135
+      "hbSeen": 1798409355184
     }
   },
   "req": {
@@ -80,12 +80,7 @@
     "499555": 1005,
     "499556": 1005,
     "499557": 1002,
-    "499558": 141
+    "499558": 309
   },
-  "live": "1586807652032188482",
-  "failsafe": {
-    "rounds": 1,
-    "since": 1798409301249,
-    "why": "mrkioko: HTTP 502; Knuffiman: HTTP 502; _gggaming: HTTP 502"
-  }
+  "live": "1586807652032188482"
 }
