@@ -11,9 +11,9 @@
       "total": 227559704,
       "counted": 1798401967102,
       "v": 2,
-      "statusAt": 1798408096592,
+      "statusAt": 1798408687192,
       "hbLeave": 1798402119211,
-      "offSeen": 1798408096592,
+      "offSeen": 1798408687192,
       "hbLast": 1798401967102,
       "hbFail": 1797983081830,
       "hbSeen": 1798402087135
@@ -29,7 +29,7 @@
       "total": 411075719,
       "counted": 1798397176051,
       "v": 2,
-      "statusAt": 1798408096637,
+      "statusAt": 1798408687239,
       "hbLeave": 1798397179138,
       "offSeen": 1798397187318,
       "hbLast": 1798397191593,
@@ -40,19 +40,19 @@
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Prototype / Lobby",
-      "server": "Prototype \u2013 Lobby",
+      "where": "Skyblock / Mining 3",
+      "server": "Skyblock \u2013 Dwarven Mines",
       "lastLogin": 1798407267692,
       "lastLogout": 1798396227201,
       "total": 1251566782,
       "counted": 1798392909735,
       "v": 2,
-      "statusAt": 1798408096825,
+      "statusAt": 1798408676881,
       "hbLeave": 1798396227201,
       "offSeen": 1798407256954,
       "hbLast": 1798407266996,
       "hbFail": 1798392081887,
-      "hbSeen": 1798407979135
+      "hbSeen": 1798408133231
     }
   },
   "req": {
@@ -80,7 +80,12 @@
     "499554": 999,
     "499555": 1005,
     "499556": 1005,
-    "499557": 810
+    "499557": 975
   },
-  "live": "1586807652032188482"
+  "live": "1586807652032188482",
+  "failsafe": {
+    "rounds": 1,
+    "since": 1798408707696,
+    "why": "_gggaming: The read operation timed out"
+  }
 }
