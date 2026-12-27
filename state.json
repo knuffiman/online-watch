@@ -3,20 +3,24 @@
     "mrkioko": {
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1797984161253,
+      "online": true,
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
+      "lastLogin": 1798384069196,
       "lastLogout": 1797987605924,
       "total": 213490942,
       "counted": 1797984161253,
       "v": 2,
-      "statusAt": 1798383776875,
+      "statusAt": 1798384069196,
       "hbLeave": 1797987605924,
-      "offSeen": 1798383776875,
+      "offSeen": 1798384058629,
       "hbLast": 1797984161253,
       "hbFail": 1797983081830,
-      "hbSeen": 1797986348884
+      "hbSeen": 1797986348884,
+      "hbWait": {
+        "since": 1798384069196,
+        "login": 1798384069196
+      }
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,7 +33,7 @@
       "total": 396630914,
       "counted": 1798379140900,
       "v": 2,
-      "statusAt": 1798383776925,
+      "statusAt": 1798384069356,
       "hbLeave": 1798381631907,
       "offSeen": 1798382664864,
       "hbLast": 1798382671369,
@@ -47,9 +51,9 @@
       "total": 1240660283,
       "counted": 1798381502435,
       "v": 2,
-      "statusAt": 1798383777092,
+      "statusAt": 1798384069383,
       "hbLeave": 1798381975980,
-      "offSeen": 1798383777092,
+      "offSeen": 1798384069383,
       "hbLast": 1798381502435,
       "hbFail": 1796404800780,
       "hbSeen": 1798381684470
@@ -80,7 +84,7 @@
     "499548": 1011,
     "499549": 1008,
     "499550": 1002,
-    "499551": 51
+    "499551": 132
   },
   "live": "1586720753821294706"
 }
