@@ -11,9 +11,9 @@
       "total": 227559704,
       "counted": 1798401967102,
       "v": 2,
-      "statusAt": 1798409903297,
+      "statusAt": 1798410355024,
       "hbLeave": 1798402119211,
-      "offSeen": 1798409903297,
+      "offSeen": 1798410355024,
       "hbLast": 1798401967102,
       "hbFail": 1797983081830,
       "hbSeen": 1798402087135
@@ -21,17 +21,17 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1798397191593,
-      "lastLogout": 1798397179138,
-      "total": 411075719,
-      "counted": 1798397176051,
+      "lastLogout": 1798410353626,
+      "total": 424237752,
+      "counted": 1798397191593,
       "v": 2,
-      "statusAt": 1798409903359,
-      "hbLeave": 1798397179138,
-      "offSeen": 1798397187318,
+      "statusAt": 1798410355073,
+      "hbLeave": 1798410353626,
+      "offSeen": 1798410355073,
       "hbLast": 1798397191593,
       "hbFail": 1796410850648,
       "hbSeen": 1798409367731
@@ -47,7 +47,7 @@
       "total": 1253437156,
       "counted": 1798407267692,
       "v": 2,
-      "statusAt": 1798409903543,
+      "statusAt": 1798410355315,
       "hbLeave": 1798409138066,
       "offSeen": 1798409259212,
       "hbLast": 1798409260330,
@@ -80,7 +80,7 @@
     "499555": 1005,
     "499556": 1005,
     "499557": 1002,
-    "499558": 309
+    "499558": 435
   },
   "live": "1586807652032188482"
 }
