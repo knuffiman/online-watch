@@ -4,19 +4,19 @@
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
       "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "where": "Skyblock / Rift",
+      "server": "Skyblock \u2013 The Rift",
       "lastLogin": 1798384069196,
       "lastLogout": 1797987605924,
       "total": 213490942,
       "counted": 1797984161253,
       "v": 2,
-      "statusAt": 1798391629776,
+      "statusAt": 1798391834235,
       "hbLeave": 1797987605924,
       "offSeen": 1798384058629,
       "hbLast": 1798384065606,
       "hbFail": 1797983081830,
-      "hbSeen": 1798391415067
+      "hbSeen": 1798391817693
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,7 +29,7 @@
       "total": 398074274,
       "counted": 1798382671369,
       "v": 2,
-      "statusAt": 1798391629935,
+      "statusAt": 1798391834473,
       "hbLeave": 1798384114729,
       "offSeen": 1798384166059,
       "hbLast": 1798384173726,
@@ -39,20 +39,24 @@
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1798384811980,
+      "online": true,
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
+      "lastLogin": 1798391834511,
       "lastLogout": 1798391626753,
       "total": 1247475056,
       "counted": 1798384811980,
       "v": 2,
-      "statusAt": 1798391629963,
+      "statusAt": 1798391834511,
       "hbLeave": 1798391626753,
-      "offSeen": 1798391629963,
+      "offSeen": 1798391823551,
       "hbLast": 1798384810178,
       "hbFail": 1796404800780,
-      "hbSeen": 1798391568518
+      "hbSeen": 1798391568518,
+      "hbWait": {
+        "since": 1798391834511,
+        "login": 1798391834511
+      }
     }
   },
   "req": {
@@ -80,7 +84,7 @@
     "499550": 1002,
     "499551": 1002,
     "499552": 1003,
-    "499553": 233
+    "499553": 290
   },
   "live": "1586720753821294706"
 }
