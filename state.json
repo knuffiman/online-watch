@@ -4,55 +4,55 @@
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
       "online": true,
-      "where": "Skyblock / Hub",
-      "server": "Skyblock \u2013 Hub",
+      "where": "Skyblock / Rift",
+      "server": "Skyblock \u2013 The Rift",
       "lastLogin": 1798384069196,
       "lastLogout": 1797987605924,
       "total": 213490942,
       "counted": 1797984161253,
       "v": 2,
-      "statusAt": 1798384381895,
+      "statusAt": 1798384811776,
       "hbLeave": 1797987605924,
       "offSeen": 1798384058629,
       "hbLast": 1798384065606,
       "hbFail": 1797983081830,
-      "hbSeen": 1798384297331
+      "hbSeen": 1798384749605
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
       "online": true,
-      "where": "Skyblock / Dynamic",
-      "server": "Skyblock \u2013 Private Island",
+      "where": "Skyblock / Rift",
+      "server": "Skyblock \u2013 The Rift",
       "lastLogin": 1798384173726,
       "lastLogout": 1798384114729,
       "total": 398074274,
       "counted": 1798382671369,
       "v": 2,
-      "statusAt": 1798384382098,
+      "statusAt": 1798384811948,
       "hbLeave": 1798384114729,
       "offSeen": 1798384166059,
       "hbLast": 1798384173726,
       "hbFail": 1796410850648,
-      "hbSeen": 1798384319127
+      "hbSeen": 1798384632673
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1798381502435,
+      "online": true,
+      "where": "Prototype / Lobby",
+      "server": "Prototype \u2013 Lobby",
+      "lastLogin": 1798384811980,
       "lastLogout": 1798381975980,
       "total": 1240660283,
       "counted": 1798381502435,
       "v": 2,
-      "statusAt": 1798384382129,
+      "statusAt": 1798384811980,
       "hbLeave": 1798381975980,
-      "offSeen": 1798384382129,
-      "hbLast": 1798381502435,
+      "offSeen": 1798384801677,
+      "hbLast": 1798384810178,
       "hbFail": 1796404800780,
-      "hbSeen": 1798381684470
+      "hbSeen": 1798384810178
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "499548": 1011,
     "499549": 1008,
     "499550": 1002,
-    "499551": 219
+    "499551": 339
   },
   "live": "1586720753821294706"
 }
