@@ -21,20 +21,19 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": true,
-      "where": "",
+      "online": false,
+      "where": null,
       "server": null,
       "lastLogin": 1798410585900,
-      "lastLogout": 1798410572295,
-      "total": 424271350,
-      "counted": 1798410565235,
+      "lastLogout": 1798410590809,
+      "total": 424276259,
+      "counted": 1798410585900,
       "v": 2,
-      "statusAt": 1798410586435,
-      "hbLeave": 1798410572295,
-      "offSeen": 1798410581323,
+      "statusAt": 1798410591398,
+      "hbLeave": 1798410590809,
       "hbLast": 1798410585900,
       "hbFail": 1796410850648,
-      "hbSeen": 1798410585900
+      "hbSeen": 1798410590080
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
