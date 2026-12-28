@@ -4,19 +4,19 @@
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
       "online": true,
-      "where": "",
-      "server": null,
+      "where": "Skyblock / Crystal Hollows",
+      "server": "Skyblock \u2013 Crystal Hollows",
       "lastLogin": 1798481489288,
       "lastLogout": 1798402119211,
       "total": 227559704,
       "counted": 1798401967102,
       "v": 2,
-      "statusAt": 1798481490473,
+      "statusAt": 1798481707418,
       "hbLeave": 1798402119211,
       "offSeen": 1798481483151,
       "hbLast": 1798481489288,
       "hbFail": 1797983081830,
-      "hbSeen": 1798481489288
+      "hbSeen": 1798481678528
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,9 +29,9 @@
       "total": 429455304,
       "counted": 1798447765260,
       "v": 2,
-      "statusAt": 1798481483254,
+      "statusAt": 1798481707754,
       "hbLeave": 1798447813723,
-      "offSeen": 1798481483254,
+      "offSeen": 1798481707754,
       "hbLast": 1798447765260,
       "hbFail": 1798414396796,
       "hbSeen": 1798447778182
@@ -39,17 +39,17 @@
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
-      "online": true,
-      "where": "Skyblock / Rift",
-      "server": "Skyblock \u2013 The Rift",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1798446475359,
-      "lastLogout": 1798410664322,
-      "total": 1254841148,
-      "counted": 1798409260330,
+      "lastLogout": 1798481686526,
+      "total": 1290052315,
+      "counted": 1798446475359,
       "v": 2,
-      "statusAt": 1798481483357,
+      "statusAt": 1798481707960,
       "hbLeave": 1798410664322,
-      "offSeen": 1798446465523,
+      "offSeen": 1798481707960,
       "hbLast": 1798446473639,
       "hbFail": 1798392081887,
       "hbSeen": 1798478278523
@@ -80,7 +80,7 @@
     "499575": 1038,
     "499576": 1035,
     "499577": 996,
-    "499578": 192
+    "499578": 255
   },
   "live": "1587155327718133904"
 }
