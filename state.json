@@ -3,17 +3,16 @@
     "mrkioko": {
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
-      "online": true,
-      "where": "Skyblock / Crystal Hollows",
-      "server": "Skyblock \u2013 Crystal Hollows",
+      "online": false,
+      "where": null,
+      "server": null,
       "lastLogin": 1798481489288,
-      "lastLogout": 1798402119211,
-      "total": 227559704,
-      "counted": 1798401967102,
+      "lastLogout": 1798484025989,
+      "total": 230096405,
+      "counted": 1798481489288,
       "v": 2,
-      "statusAt": 1798483756027,
-      "hbLeave": 1798402119211,
-      "offSeen": 1798481483151,
+      "statusAt": 1798484026180,
+      "hbLeave": 1798484025989,
       "hbLast": 1798481489288,
       "hbFail": 1797983081830,
       "hbSeen": 1798481678528
@@ -29,9 +28,9 @@
       "total": 429455304,
       "counted": 1798447765260,
       "v": 2,
-      "statusAt": 1798483756354,
+      "statusAt": 1798484016794,
       "hbLeave": 1798447813723,
-      "offSeen": 1798483756354,
+      "offSeen": 1798484016794,
       "hbLast": 1798447765260,
       "hbFail": 1798414396796,
       "hbSeen": 1798447778182
@@ -47,9 +46,9 @@
       "total": 1290052315,
       "counted": 1798446475359,
       "v": 2,
-      "statusAt": 1798483756481,
+      "statusAt": 1798484016894,
       "hbLeave": 1798410664322,
-      "offSeen": 1798483756481,
+      "offSeen": 1798484016894,
       "hbLast": 1798446473639,
       "hbFail": 1798392081887,
       "hbSeen": 1798478278523
@@ -80,7 +79,7 @@
     "499575": 1038,
     "499576": 1035,
     "499577": 996,
-    "499578": 825
+    "499578": 897
   },
   "live": "1587155327718133904"
 }
