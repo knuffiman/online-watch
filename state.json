@@ -11,7 +11,7 @@
       "total": 235955804,
       "counted": 1798484035012,
       "v": 2,
-      "statusAt": 1798548335569,
+      "statusAt": 1798548939442,
       "hbLeave": 1798489894411,
       "offSeen": 1798542228141,
       "hbLast": 1798542236305,
@@ -29,9 +29,9 @@
       "total": 432475409,
       "counted": 1798484288936,
       "v": 2,
-      "statusAt": 1798548335792,
+      "statusAt": 1798548939725,
       "hbLeave": 1798487309041,
-      "offSeen": 1798548335792,
+      "offSeen": 1798548939725,
       "hbLast": 1798484288296,
       "hbFail": 1798414396796,
       "hbSeen": 1798486920538
@@ -40,19 +40,19 @@
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Mining 3",
-      "server": "Skyblock \u2013 Dwarven Mines",
+      "where": "Skyblock / Combat 3",
+      "server": "Skyblock \u2013 The End",
       "lastLogin": 1798530686100,
       "lastLogout": 1798494937790,
       "total": 1296016866,
       "counted": 1798488973239,
       "v": 2,
-      "statusAt": 1798548335853,
+      "statusAt": 1798548939794,
       "hbLeave": 1798494937790,
       "offSeen": 1798530680910,
       "hbLast": 1798530686100,
       "hbFail": 1798392081887,
-      "hbSeen": 1798548315301
+      "hbSeen": 1798548337737
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "499593": 1032,
     "499594": 1005,
     "499595": 999,
-    "499596": 762
+    "499596": 930
   },
   "live": "1587416021457830083"
 }
