@@ -4,19 +4,19 @@
       "uuid": "2c8d3d5f841540c0987e06d889f1bf02",
       "shown": "mrkioko",
       "online": true,
-      "where": "",
-      "server": null,
+      "where": "Skyblock / Rift",
+      "server": "Skyblock \u2013 The Rift",
       "lastLogin": 1798542236305,
       "lastLogout": 1798489894411,
       "total": 235955804,
       "counted": 1798484035012,
       "v": 2,
-      "statusAt": 1798542236810,
+      "statusAt": 1798542282818,
       "hbLeave": 1798489894411,
       "offSeen": 1798542228141,
       "hbLast": 1798542236305,
       "hbFail": 1797983081830,
-      "hbSeen": 1798542236305
+      "hbSeen": 1798542269877
     },
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
@@ -29,9 +29,9 @@
       "total": 432475409,
       "counted": 1798484288936,
       "v": 2,
-      "statusAt": 1798542228205,
+      "statusAt": 1798542283032,
       "hbLeave": 1798487309041,
-      "offSeen": 1798542228205,
+      "offSeen": 1798542283032,
       "hbLast": 1798484288296,
       "hbFail": 1798414396796,
       "hbSeen": 1798486920538
@@ -40,19 +40,19 @@
       "uuid": "562fe7f8702045da9182379182dead73",
       "shown": "_gggaming",
       "online": true,
-      "where": "Skyblock / Combat 3",
-      "server": "Skyblock \u2013 The End",
+      "where": "Skyblock / Dynamic",
+      "server": "Skyblock \u2013 Private Island",
       "lastLogin": 1798530686100,
       "lastLogout": 1798494937790,
       "total": 1296016866,
       "counted": 1798488973239,
       "v": 2,
-      "statusAt": 1798542228263,
+      "statusAt": 1798542283089,
       "hbLeave": 1798494937790,
       "offSeen": 1798530680910,
       "hbLast": 1798530686100,
       "hbFail": 1798392081887,
-      "hbSeen": 1798541950515
+      "hbSeen": 1798542241114
     }
   },
   "req": {
@@ -80,7 +80,7 @@
     "499592": 1035,
     "499593": 1032,
     "499594": 1005,
-    "499595": 66
+    "499595": 81
   },
   "live": "1587416021457830083"
 }
