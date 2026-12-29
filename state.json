@@ -11,7 +11,7 @@
       "total": 242704716,
       "counted": 1798542236305,
       "v": 2,
-      "statusAt": 1798560777911,
+      "statusAt": 1798560852363,
       "hbLeave": 1798548985217,
       "hbLast": 1798548994010,
       "hbFail": 1797983081830,
@@ -20,19 +20,20 @@
     "Knuffiman": {
       "uuid": "898089247cc1490c82daba24b47c8cb1",
       "shown": "Knuffiman",
-      "online": false,
-      "where": null,
-      "server": null,
-      "lastLogin": 1798560771899,
+      "online": true,
+      "where": "Wool Games / Lobby",
+      "server": "Wool Games \u2013 Lobby",
+      "lastLogin": 1798560852570,
       "lastLogout": 1798560778487,
       "total": 432481997,
       "counted": 1798560771899,
       "v": 2,
-      "statusAt": 1798560779608,
+      "statusAt": 1798560852570,
       "hbLeave": 1798560778487,
-      "hbLast": 1798560771899,
+      "offSeen": 1798560841583,
+      "hbLast": 1798560851346,
       "hbFail": 1798414396796,
-      "hbSeen": 1798560771899
+      "hbSeen": 1798560851346
     },
     "_gggaming": {
       "uuid": "562fe7f8702045da9182379182dead73",
@@ -45,7 +46,7 @@
       "total": 1296016866,
       "counted": 1798488973239,
       "v": 2,
-      "statusAt": 1798560778251,
+      "statusAt": 1798560852776,
       "hbLeave": 1798494937790,
       "offSeen": 1798530680910,
       "hbLast": 1798530686100,
@@ -78,7 +79,7 @@
     "499597": 997,
     "499598": 1004,
     "499599": 999,
-    "499600": 216
+    "499600": 237
   },
   "live": "1587502905731191023"
 }
